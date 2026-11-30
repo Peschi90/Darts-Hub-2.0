@@ -7,8 +7,10 @@ und macOS auf x64 und ARM64. Beta-Updates in Hub 1 aktivieren und das Update ins
 Ab der geplanten Brückenbeta `b2.0.2.8` kann ein vorhandener Hub 2 nach Bestätigung
 ersetzt werden. Die bisherigen Ordner samt Schlüsseln werden daneben gesichert.
 Bei geschlossenem Hub 1 startet `darts-hub --migrate-to-v2` den Umstieg mit der
-Hub-2-TUI. Ab der geplanten Brückenbeta `b2.0.2.9` werden fehlende Pfade
-übersprungen und in einem gemeinsamen Hinweis aufgeführt. Der Migrationsbericht
+Hub-2-TUI. Seit der Brückenbeta `b2.0.2.9` werden fehlende Pfade
+übersprungen und in einem gemeinsamen Hinweis aufgeführt. Ab der geplanten
+Brückenbeta `b2.0.2.10` wird vorhandener Benutzer-Autostart nach erfolgreichem
+Umstieg für Hub 2 eingerichtet. Der Migrationsbericht
 nennt Erweiterungen, die einen manuellen Start
 brauchen. Die folgenden Schritte betreffen den manuellen JSON-Import.
 
@@ -56,8 +58,9 @@ and ARM64. Enable beta updates in Hub 1 and install the update. Starting with th
 planned bridge beta `b2.0.2.8`, you can confirm replacement of an existing Hub 2
 setup. Its previous directories and keys are backed up beside their original locations.
 With Hub 1 closed, run `darts-hub --migrate-to-v2` to migrate and open
-the Hub 2 TUI. Starting with the planned bridge beta `b2.0.2.9`, missing paths
-are skipped and listed in a single notice. The migration report identifies extensions that require manual
+the Hub 2 TUI. Starting with bridge beta `b2.0.2.9`, missing paths are skipped
+and listed in a single notice. The planned bridge beta `b2.0.2.10` transfers existing
+user autostart entries after a successful upgrade. The migration report identifies extensions that require manual
 startup. The steps below cover manual JSON import.
 
 ### Run the import
