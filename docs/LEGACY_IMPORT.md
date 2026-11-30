@@ -2,11 +2,14 @@
 
 ## Deutsch
 
-Für den geplanten automatischen Umstieg ist die Hub-1-Brückenbeta `b2.0.2.7` vorgesehen.
-Sie ist für Windows, Linux und macOS auf x64 und ARM64 vorbereitet. Sobald sie
-veröffentlicht ist, Beta-Updates in Hub 1 aktivieren und das Update installieren.
+Für den automatischen Umstieg gibt es die Hub-1-Brückenbeta für Windows, Linux
+und macOS auf x64 und ARM64. Beta-Updates in Hub 1 aktivieren und das Update installieren.
+Ab der geplanten Brückenbeta `b2.0.2.8` kann ein vorhandener Hub 2 nach Bestätigung
+ersetzt werden. Die bisherigen Ordner samt Schlüsseln werden daneben gesichert.
 Bei geschlossenem Hub 1 startet `darts-hub --migrate-to-v2` den Umstieg mit der
-Hub-2-TUI. Der Migrationsbericht nennt Erweiterungen, die einen manuellen Start
+Hub-2-TUI. Ab der geplanten Brückenbeta `b2.0.2.9` werden fehlende Pfade
+übersprungen und in einem gemeinsamen Hinweis aufgeführt. Der Migrationsbericht
+nennt Erweiterungen, die einen manuellen Start
 brauchen. Die folgenden Schritte betreffen den manuellen JSON-Import.
 
 ### Import durchführen
@@ -48,10 +51,13 @@ Terminal/Headless: `DartsHub --headless --import-legacy apps-downloadable.json
 
 ## English
 
-The planned automatic upgrade uses Hub 1 bridge beta `b2.0.2.7` on Windows, Linux
-and macOS x64 and ARM64. Once published, enable beta updates in Hub 1 and install
-the update. With Hub 1 closed, run `darts-hub --migrate-to-v2` to migrate and open
-the Hub 2 TUI. The migration report identifies extensions that require manual
+The Hub 1 bridge beta supports automatic upgrades on Windows, Linux and macOS x64
+and ARM64. Enable beta updates in Hub 1 and install the update. Starting with the
+planned bridge beta `b2.0.2.8`, you can confirm replacement of an existing Hub 2
+setup. Its previous directories and keys are backed up beside their original locations.
+With Hub 1 closed, run `darts-hub --migrate-to-v2` to migrate and open
+the Hub 2 TUI. Starting with the planned bridge beta `b2.0.2.9`, missing paths
+are skipped and listed in a single notice. The migration report identifies extensions that require manual
 startup. The steps below cover manual JSON import.
 
 ### Run the import
