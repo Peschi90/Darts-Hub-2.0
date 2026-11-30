@@ -2,6 +2,13 @@
 
 ## Deutsch
 
+Für den geplanten automatischen Umstieg ist die Hub-1-Brückenbeta `b2.0.2.7` vorgesehen.
+Sie ist für Windows, Linux und macOS auf x64 und ARM64 vorbereitet. Sobald sie
+veröffentlicht ist, Beta-Updates in Hub 1 aktivieren und das Update installieren.
+Bei geschlossenem Hub 1 startet `darts-hub --migrate-to-v2` den Umstieg mit der
+Hub-2-TUI. Der Migrationsbericht nennt Erweiterungen, die einen manuellen Start
+brauchen. Die folgenden Schritte betreffen den manuellen JSON-Import.
+
 ### Import durchführen
 1. GUI: **Einstellungen → Allgemein → Alte Darts-Hub-Konfiguration importieren**.
    TUI: **Einstellungen / Lizenz → Alte Darts-Hub-Konfiguration importieren**.
@@ -40,6 +47,12 @@ Terminal/Headless: `DartsHub --headless --import-legacy apps-downloadable.json
   GIF-Medien und Einstellungen: [GIF](GIF.md).
 
 ## English
+
+The planned automatic upgrade uses Hub 1 bridge beta `b2.0.2.7` on Windows, Linux
+and macOS x64 and ARM64. Once published, enable beta updates in Hub 1 and install
+the update. With Hub 1 closed, run `darts-hub --migrate-to-v2` to migrate and open
+the Hub 2 TUI. The migration report identifies extensions that require manual
+startup. The steps below cover manual JSON import.
 
 ### Run the import
 1. GUI: **Settings → General → Import old Darts-Hub configuration**.

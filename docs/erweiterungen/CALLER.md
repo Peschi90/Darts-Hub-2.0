@@ -4,7 +4,7 @@
 
 - Sprachansagen für Scores, Bust und Spiel-/Leg-/Match-Gewinne sowie besondere Score-Reaktionen, sofern im Soundpack vorhanden.
 - Einzel-Darts als Punktzahl, Segmentname oder Segment-Effekt; zusätzlich den Gesamtscore der Aufnahme ansagen.
-- Gesamtscore wartet auf die Dart-3-Ansage. Neue passende Ansagen können laufende Calls einschließlich Gesamtscore unterbrechen.
+- Der Gesamtscore wartet auf die Dart-3-Ansage. Bei Bots spielt der Caller den Gesamtscore vollständig ab und reiht die nächste Ansage dahinter ein. Bei menschlichen Spielern kann die nächste Ansage den Gesamtscore unterbrechen.
 - Spielernamen bzw. Spielernummern bei Leg-/Set-Anfang und -Ende, Checkout und optional jedem Spielerwechsel.
 - Bot-Aktionen ein-/ausschließen; Checkout-Hinweise in ihrer Wiederholung begrenzen und auf den Spieler des eigenen Boards einschränken.
 - Realistische X01-Bühnenansagen mit Set-/Leg-Nummer und Startspieler; Ersatzansagen bei fehlenden Spezialdateien.

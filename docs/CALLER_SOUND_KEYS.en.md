@@ -13,7 +13,7 @@ GUI, TUI, local output and browser caller use the same recorded sounds and event
 - `EnableScoreCalls` enables numeric calls and Cricket visit announcements. `CallEveryDartTotalScore` adds visit calls in modes 1–3; mode 0 requests them regardless of this switch.
 - `CallCurrentPlayer`: 0 = off; 1 = start, checkout and win; 2 = also player/new visit. `CallBotActions` controls bot announcements.
 - `AmbientSounds > 0` enables the independent background channel. `AmbientSoundsAfterCalls` controls ordering. A new ambient effect replaces the previous one.
-- Enabled incoming dart calls can interrupt ordinary announcements. With individual calls disabled, a dart alone does not interrupt speech. Visit totals follow dart 3 and remain interruptible. Bust and winning announcements retain their priority.
+- Enabled incoming dart calls can interrupt ordinary announcements. With individual calls disabled, a dart alone does not interrupt speech. Visit totals follow dart 3. Bot totals finish before the next announcement. The next announcement can interrupt a human player's total. Bust and winning announcements retain their priority.
 
 ## Start, finish and names
 

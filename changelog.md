@@ -1,6 +1,6 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.67
+## v0.1.0-beta.69
 
 <!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
 
@@ -8,8 +8,7 @@
 
 #### Allgemein / General
 
-- Schnellere Release-Prüfungen mit gezielten Betriebssystemtests; Pakete für alle sechs Plattformen bleiben erhalten.
-- Lokale Builds verwenden zuverlässig das .NET-10-SDK, auch wenn neuere SDKs installiert sind; das behebt den Debug-Buildfehler nach einer Neuinstallation.
+- Der Umstieg von Hub 1 schützt die bisherigen Konfigurationsdateien, meldet fehlende und manuell zu startende Erweiterungen und bestätigt den ersten Start.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -19,28 +18,34 @@
 
 #### Caller
 
+- Eigene Soundpack-Ansagen für Checkout-Kombis können die normale Gewinnansage ersetzen.
+- Der Caller spielt Gesamtscore-Ansagen für Bots vollständig ab und reiht die nächste Ansage dahinter ein. Bei menschlichen Spielern kann die nächste Ansage den Gesamtscore unterbrechen.
+
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
 #### WLED
 
+- Checkout-Kombis lösen bei einem passenden X01-Finish einen eigenen Effekt mit Vorrang vor Game Shot und Match Shot aus. Das gilt auch für Hub75.
+
+- Game-Shot- und Match-Shot-Effekte laufen für die eingestellte Dauer weiter, auch wenn die Darts vorher entnommen werden oder Autodarts das Match bereits beendet.
+
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
-#### Hub75 / MatrixMind
-
-- MatrixMind 1.6.6 bringt frei wählbare Anzeigefarben, drei Standby-Szenen mit Thunder Run, neue Spiel- und Leg-Effekte sowie weitere Trainingsmodi für alle Panelgrößen; GUI, TUI und Web speichern dieselben Einstellungen.
-- Nach dem dritten Pfeil beginnt die Takeout-Animation frühestens nach 1,5 Sekunden; Spielerwechsel und Korrekturen verwerfen die wartende Anzeige.
-
 #### PixelIt
+
+- Checkout-Kombis können eine eigene Anzeige anstelle des Game- oder Match-Shots auslösen.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
 #### AwtrixNG
 
+- Checkout-Kombis können eine eigene Anzeige anstelle des Game- oder Match-Shots auslösen.
+
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
-- Separates Diagnosepaket für Windows und Linux sammelt ohne Python Firmwareangaben und App-Namen vor und nach einem Importfehler; auf Wunsch lässt sich eine vorhandene App zur Fehlerprüfung aktivieren.
-
 #### GIF
+
+- Checkout-Kombis können ein eigenes GIF anstelle der üblichen Siegeranimation anzeigen.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -71,8 +76,7 @@
 
 #### Allgemein / General
 
-- Faster release checks with targeted operating-system tests; packages remain available for all six platforms.
-- Local builds reliably use the .NET 10 SDK even when newer SDKs are installed, fixing the debug build failure after a fresh installation.
+- Upgrading from Hub 1 preserves existing configuration files, reports missing extensions and extensions that require manual start, and confirms the first launch.
 
 <!-- Add brief user-facing changes here. -->
 
@@ -82,28 +86,34 @@
 
 #### Caller
 
+- Custom soundpack calls for checkout combos can replace the normal win announcement.
+- The Caller finishes bot visit totals before playing the next announcement. The next announcement can interrupt a human player's visit total.
+
 <!-- Add brief user-facing changes here. -->
 
 #### WLED
 
+- Checkout combos can play their own effect on a matching X01 finish, with priority over Game Shot and Match Shot. This also applies to HUB75.
+
+- Game Shot and Match Shot effects play for the configured duration, even if darts are removed or Autodarts closes the match sooner.
+
 <!-- Add brief user-facing changes here. -->
 
-#### Hub75 / MatrixMind
-
-- MatrixMind 1.6.6 adds custom display colors, three standby scenes including Thunder Run, new game and leg effects and more practice modes for every panel size; GUI, TUI and web share the same saved settings.
-- The takeout animation waits at least 1.5 seconds after the third dart; player changes and corrections discard the pending display.
-
 #### PixelIt
+
+- Checkout combos can display their own effect in place of Game Shot or Match Shot.
 
 <!-- Add brief user-facing changes here. -->
 
 #### AwtrixNG
 
+- Checkout combos can display their own effect in place of Game Shot or Match Shot.
+
 <!-- Add brief user-facing changes here. -->
 
-- A separate Windows and Linux diagnostic package collects firmware details and app names around an import error without Python; an optional test activates an existing app to help investigate the failure.
-
 #### GIF
+
+- Checkout combos can show their own GIF in place of the usual victory animation.
 
 <!-- Add brief user-facing changes here. -->
 

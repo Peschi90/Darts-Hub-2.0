@@ -14,6 +14,7 @@ Alle aktuell auswählbaren Regeltypen. Ein Haken bedeutet: Das Modul bietet den 
 | Einzelwurf auf Feld (`DartField`) | Treffer auf gewähltem Feld und optionalem Ring. | ✓ | ✓ | ✓ | ✓ |
 | Single / Double / Triple (`Multiplier`) | Treffer mit dem gewählten Multiplikator unabhängig vom Feld. | ✓ | ✓ | ✓ | ✓ |
 | Drei-Dart-Kombination (`Combo`) | Drei-Dart-Kombination, Reihenfolge unerheblich, kein Bust. | ✓ | ✓ | ✓ | ✓ |
+| Checkout-Kombi (`CheckoutCombo`) | Ein bis drei Darts, die einen erfolgreichen X01-Checkout ergeben. | ✓ | ✓ | ✓ | ✓ |
 | Cricket/Tactics-Mark (`CricketMark`) | Gewertete Marks ohne Abschluss oder Punkte. | ✓ | ✓ | ✓ | ✓ |
 | Cricket/Tactics-Feld abgeschlossen (`CricketClosed`) | Dritte Mark erreicht, ohne Punkte. | ✓ | ✓ | ✓ | ✓ |
 | Cricket/Tactics-Punkte (`CricketScored`) | Punkte erzielt; bei Cut Throat für offene Gegner. | ✓ | ✓ | ✓ | ✓ |
@@ -57,6 +58,16 @@ GUI: Ereigniskarte öffnen und speichern. TUI: `DartsHub --tui`, Modul auswähle
 - Namensvorrang und Sortierung: [gemeinsame Funktionen](GEMEINSAM.md). GIF hat keinen zusätzlichen Namensvorrang.
 
 Use **DMU** with a field/ring or multiplier for single-dart effects, including animated matrix scores. `DartScore` is no longer offered for new rules. Saved and v1-imported legacy rules retain their values and license requirements.
+
+## Checkout-Kombi / Checkout combo
+
+Lege in WLED, Hub75, PixelIt, AWTRIX-NG oder GIF eine Ereignisregel mit dem Auslöser **Checkout-Kombi** an. Für 100 Restpunkte kannst du etwa `t20,d20` eintragen. Ein einzelnes `d20` passt auf ein Checkout mit genau einem Dart. Die Reihenfolge spielt keine Rolle. `s0` steht für einen allgemeinen Fehlwurf und `m20` für einen Fehlwurf auf das 20er-Feld. Autodarts muss den erfolgreichen X01-Abschluss bestätigen. Eine passende Regel hat für ihr Ziel Vorrang vor Game Shot, Match Shot und High Finish. In WLED und Hub75 gilt die Expertenfreigabe für Kombis.
+
+Im Caller unter **Checkout → Checkout-Kombi-Sounds** etwa `t20,d20=finish100 | d20=finish40` eintragen. Die Namen stammen aus dem ausgewählten Soundpack und werden ohne Dateiendung eingegeben. Fehlt der Sound, greift die übliche Gewinnansage. Die Einstellungen lassen sich auch über die jeweilige Modulseite in `DartsHub --tui` bearbeiten.
+
+Add a **Checkout combo** event rule in WLED, HUB75, PixelIt, AWTRIX-NG or GIF. For 100 points remaining, enter `t20,d20`. A single `d20` matches a one-dart checkout. Order does not matter. `s0` represents a generic miss and `m20` a miss on field 20. Autodarts must confirm a successful X01 finish. Matching rules take priority over Game Shot, Match Shot and High Finish for their targets. WLED and HUB75 use the existing expert access for combos.
+
+Under **Caller → Checkout → Checkout combo sounds**, enter a mapping such as `t20,d20=finish100 | d20=finish40`. Use keys from the selected soundpack without the file extension. A missing sound keeps the normal win announcement. You can also edit these settings on the respective module page in `DartsHub --tui`.
 
 ## Textvariablen für PixelIt und AwtrixNG
 

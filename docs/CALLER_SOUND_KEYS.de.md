@@ -13,7 +13,7 @@ GUI, TUI, lokale Wiedergabe und Browser-Caller verwenden dieselben aufgezeichnet
 - `EnableScoreCalls` schaltet numerische Punkt- und Cricket-Aufnahmeansagen ein. `CallEveryDartTotalScore` fordert bei Modus 1–3 zusätzlich die Aufnahmeansage an; bei Modus 0 erfolgt sie unabhängig davon.
 - `CallCurrentPlayer`: 0 = aus; 1 = Start, Checkout und Sieg; 2 = zusätzlich neuer Spieler/Turn. `CallBotActions` entscheidet über Bot-Ansagen.
 - `AmbientSounds > 0` aktiviert den separaten Hintergrundkanal. `AmbientSoundsAfterCalls` bestimmt die Reihenfolge gegenüber Sprachansagen. Ein neuer Ambient-Effekt ersetzt den vorherigen.
-- Ein neuer aktivierter Dartcall kann eine laufende normale Ansage abbrechen. Bei ausgeschalteten Einzelwurfansagen unterbricht ein Dart allein keine Ansage. Der Gesamtscore wartet auf Dart 3, kann danach aber unterbrochen werden. Bust und Siegeransagen behalten ihre Priorität.
+- Ein neuer aktivierter Dartcall kann eine laufende normale Ansage abbrechen. Bei ausgeschalteten Einzelwurfansagen unterbricht ein Dart allein keine Ansage. Der Gesamtscore wartet auf Dart 3. Bei Bots läuft er vollständig ab, bevor die nächste Ansage folgt. Bei menschlichen Spielern kann die nächste Ansage den Gesamtscore unterbrechen. Bust und Siegeransagen behalten ihre Priorität.
 
 ## Start, Ende und Namen
 

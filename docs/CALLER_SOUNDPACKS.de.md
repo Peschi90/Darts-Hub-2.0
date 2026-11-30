@@ -125,7 +125,7 @@ Für normale Felder ist `<Feld>` 1–20. Bull verwendet in Modus 2 `bull` / `bul
 
 Beim Fehlwurf wird das übermittelte Feld verwendet, z. B. `m0`, `m20`, `effect_m0`, `effect_m20`. Der allgemeine Effekt `effect_miss` deckt alle Nullpunkte ab. Der Segmentmodus 2 hat **keinen** allgemeinen `miss`-Dateiersatz; dort gibt es nur die konkrete `m<Feld>`-Datei oder TTS.
 
-Ein neuer aktivierter Einzelwurfcall kann eine laufende normale Ansage abbrechen. Der Gesamtscore wartet auf Dart 3, bleibt danach aber unterbrechbar. Bust und Siegeransagen behalten ihre Priorität. Bei deaktivierten Einzelwurfansagen unterbricht ein neuer Dart allein keine laufende Ansage.
+Ein neuer aktivierter Einzelwurfcall kann eine laufende normale Ansage abbrechen. Der Gesamtscore wartet auf Dart 3. Bei Bots folgt die nächste Ansage erst nach dem Gesamtscore. Bei menschlichen Spielern kann die nächste Ansage den Gesamtscore unterbrechen. Bust und Siegeransagen behalten ihre Priorität. Bei deaktivierten Einzelwurfansagen unterbricht ein neuer Dart allein keine laufende Ansage.
 
 ## 6. Spielernamen und Bots
 

@@ -125,7 +125,7 @@ Regular fields use 1–20. Bull uses `bull` / `bullseye` in mode 2 and `effect_b
 
 Misses use the reported field, for example `m0`, `m20`, `effect_m0`, `effect_m20`. The general effect `effect_miss` covers all zero-point darts. Segment mode 2 has **no** general `miss` file fallback; only the specific `m<field>` recording or TTS.
 
-Enabled individual calls can interrupt ordinary announcements. Visit totals follow dart 3 and remain interruptible afterward. Bust and winner announcements retain their priority. With individual calls disabled, an incoming dart alone does not interrupt speech.
+Enabled individual calls can interrupt ordinary announcements. Visit totals follow dart 3. Bot totals finish before the next announcement. The next announcement can interrupt a human player's total. Bust and winner announcements retain their priority. With individual calls disabled, an incoming dart alone does not interrupt speech.
 
 ## 6. Player names and bots
 
@@ -224,4 +224,4 @@ GUI and terminal share the same playback on all three operating systems. Audio l
 
 ## Cricket and corrected call timing
 
-Cricket, Tactics and Hidden Cricket now use server marks and scoring mode. See the [complete key reference](CALLER_SOUND_KEYS.en.md) for exact Cricket hit effects, mark totals, optional point phrases and field transitions. Bull segment/effect keys are `bull`, `bullseye`, `effect_bull`, `effect_bullseye`; existing `s25`/`d25` and effect equivalents remain fallbacks. Visit totals follow dart 3 and remain interruptible. Disabled individual calls do not interrupt speech merely because a dart arrives.
+Cricket, Tactics and Hidden Cricket now use server marks and scoring mode. See the [complete key reference](CALLER_SOUND_KEYS.en.md) for exact Cricket hit effects, mark totals, optional point phrases and field transitions. Bull segment/effect keys are `bull`, `bullseye`, `effect_bull`, `effect_bullseye`. Existing `s25`/`d25` and effect equivalents remain fallbacks.
