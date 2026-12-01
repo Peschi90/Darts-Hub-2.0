@@ -1,6 +1,6 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.71
+## v0.1.0-beta.72
 
 <!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
 
@@ -8,12 +8,7 @@
 
 #### Allgemein / General
 
-- Ein vorhandener Hub-1-Benutzerautostart wird nach erfolgreichem Umstieg für Hub 2 eingerichtet.
-- Der Umstieg von Hub 1 schützt die bisherigen Konfigurationsdateien, meldet fehlende und manuell zu startende Erweiterungen und bestätigt den ersten Start.
-- Eine vorhandene Hub-2-Installation kann beim Umstieg nach Bestätigung ersetzt werden. Die bisherigen Daten werden gesichert und bei einem Fehler wiederhergestellt.
-- Fehlende Pfade halten den Umstieg von Hub 1 nicht mehr auf. Die betroffenen Einstellungen erscheinen in einem gemeinsamen Hinweis. Mitgelieferte PixelIt-Vorlagen werden nach einem Ordnerumzug wiedergefunden.
-
-
+- Beschädigte Begleitdateien und alte Anmeldesitzungen stoppen den Hub-1-Umstieg nicht mehr. Bei fehlerhafter Konfiguration nennt der Bericht die betroffene Datei.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -65,12 +60,7 @@
 
 #### Allgemein / General
 
-- An existing Hub 1 user autostart entry transfers to Hub 2 after a successful upgrade.
-- Upgrading from Hub 1 preserves existing configuration files, reports missing extensions and extensions that require manual start, and confirms the first launch.
-- During migration, an existing Hub 2 installation can be replaced after confirmation. Its previous data is backed up and restored if the upgrade fails.
-- Missing paths no longer interrupt the Hub 1 upgrade. A single notice lists affected settings. Bundled PixelIt templates are recovered after a folder move.
-
-
+- Damaged auxiliary files and old sign-in sessions no longer stop the Hub 1 upgrade. The migration report identifies the affected configuration file when parsing fails.
 
 <!-- Add brief user-facing changes here. -->
 
