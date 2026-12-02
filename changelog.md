@@ -1,6 +1,6 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.72
+## v0.1.0-beta.73
 
 <!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
 
@@ -8,7 +8,7 @@
 
 #### Allgemein / General
 
-- Beschädigte Begleitdateien und alte Anmeldesitzungen stoppen den Hub-1-Umstieg nicht mehr. Bei fehlerhafter Konfiguration nennt der Bericht die betroffene Datei.
+- Der Umstieg von Hub 1 archiviert alte Caller- und Extern-Einstellungen geschützt. Der Migrationsbericht nennt die betroffenen Module und Argumente und kennzeichnet Einstellungen, die den Umstieg stoppen.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -60,7 +60,7 @@
 
 #### Allgemein / General
 
-- Damaged auxiliary files and old sign-in sessions no longer stop the Hub 1 upgrade. The migration report identifies the affected configuration file when parsing fails.
+- The Hub 1 upgrade stores retired Caller and Extern settings in the protected archive. The migration report names affected modules and arguments and identifies settings that block the upgrade.
 
 <!-- Add brief user-facing changes here. -->
 
