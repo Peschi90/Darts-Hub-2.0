@@ -18,7 +18,7 @@ HubX unterstützt GIFs und PNG-Pixelgrafiken auch in **64×8**. Auflösungsfilte
 
 ### Entdecken und übernehmen
 
-Im HubX-Bereich der gewünschten Erweiterung **Effekte entdecken** öffnen. Beiträge suchen, animierte Vorschau und Auslöseeinstellungen ansehen und gegebenenfalls bewerten. Eine Miniansicht muss eventuell auf HubX erst vorbereitet werden. **Übernehmen** startet die lokale Prüfung: Geräte wählen, Konflikte lösen und bestätigen. Einstellungen werden gespeichert und sofort geladen.
+Im HubX-Bereich der gewünschten Erweiterung **Effekte entdecken** öffnen. Beiträge suchen, animierte Vorschau und Auslöseeinstellungen ansehen und gegebenenfalls bewerten. HubX erzeugt neue Miniaturen mit 20 Bildern pro Sekunde. Im Terminal den Beitrag und dann **Animierte Vorschau** wählen. Beim ersten Aufruf kann die Vorbereitung dauern. **Übernehmen** startet die lokale Prüfung: Geräte wählen, Konflikte lösen und bestätigen. Einstellungen werden gespeichert und sofort geladen.
 
 Auf der Website liefert **An Darts-Hub senden** einen Beitrag an eine verfügbare Installation. Darts-Hub muss laufen und HubX erreichen können. Der Posteingang übernimmt nichts ohne deine Bestätigung. Alternativ die **Paket-JSON** herunterladen und im HubX-Dateiimport öffnen. Eine rohe GIF-Datei ist keine Paket-JSON. Beide Wege verwenden dieselben Prüfungen.
 
@@ -57,7 +57,7 @@ HubX is available in **AWTRIX NG, PixelIt and WLED**. The GIF display module has
 
 HubX supports GIFs and PNG pixel graphics in **64×8** too, with resolution filters and size labels. AWTRIX event previews use the source controller's 32×8 or 64×8 display size; importing does not change target device settings. The AWTRIX HubX browser in GUI, TUI, local web UI and webapp also offers a resolution filter. PixelIt animations remain limited to 32×8.
 
-HubX requires **hubx_access**. Verify your saved license and accept the current legal documents when prompted. Discover effects from the HubX section of each module, inspect previews and trigger conditions, then confirm the local import. Website **Send to Darts-Hub** delivers a package to a running installation for review. Downloaded **package JSON** files use the same workflow.
+HubX requires **hubx_access**. Verify your saved license and accept the current legal documents when prompted. Discover effects from the HubX section of each module, inspect previews and trigger conditions, then confirm the local import. HubX generates new thumbnails at 20 frames per second. In the terminal, select the item and then **Animated preview**. The first request may take time to render. Website **Send to Darts-Hub** delivers a package to a running installation for review. Downloaded **package JSON** files use the same workflow.
 
 Event packages include their required resources. Standalone GIFs upload to a selected AWTRIX NG controller, standalone WLED presets upload only to a selected controller, and standalone Pixelit templates save to the template library: none creates a rule. Compare, rename or overwrite GIF name collisions. WLED requires free replacement IDs, which imported rules then use. Templates use meaningful `_hubX` names.
 

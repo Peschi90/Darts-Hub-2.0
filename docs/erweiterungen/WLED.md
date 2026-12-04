@@ -17,7 +17,7 @@
 - Namensregel übersteuert allgemeinen gleichen Regeltyp pro Zielgerät.
 - Bei gleichzeitig passenden Ereignissen: High Finish vor Matchgewinn, Spielgewinn, Bust, Cricket/Tactics-Trefferereignissen, Kombination, exaktem Score, Scorebereich, Feld, Multiplikator und übrigen Ereignissen. Danach zählt Regelspezifität; pro Gerät wird ein Effekt gewählt.
 - Idle bei Match-/Legstart und im Spielablauf; Rückkehr nach begrenzten Effekten/Takeout. Dauer **0** bei Spielregeln bedeutet bis zum Takeout.
-- Ausschalten bei Anwendungsstart bzw. nach Spielende; Schlaf-Effekt nach Inaktivität und optional späteres Ausschalten.
+- Ausschalten bei Anwendungsstart bzw. nach Spielende; Ruheeffekt nach Ablauf der Wartezeit ab Matchende und optional späteres Ausschalten. Ein Neustart oder Autodarts-Verbindungsabbruch startet die Wartezeit nicht. Die Zeiten sind in GUI und TUI (`DartsHub --tui`) unter WLED → Ruhemodus einstellbar.
 - **Match beendet und verlassen:** regulären Abschluss und Abbruch erfassen. Passende Exit-Regel übersteuert das automatische Ausschalten pro Zielgerät.
 - Board vor Effekten kurz pausieren oder nach Gewinn stoppen; Board-Manager-Adresse einstellen bzw. aus Autodarts beziehen. Kein Caller nötig.
 
