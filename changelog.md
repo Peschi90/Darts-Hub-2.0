@@ -1,6 +1,6 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.74
+## v0.1.0-beta.75
 
 <!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
 
@@ -8,11 +8,12 @@
 
 #### Allgemein / General
 
+- Der Umstieg übernimmt auch ältere Schreibweisen für Effektregeln und Sprachbefehle. Der Migrationsbericht nennt ausgelassene Einstellungen und fehlende Browser mit dem betroffenen Eintrag.
+- Eigene Programme und Webseiten mit gleichem Namen bleiben beim Umstieg getrennt. Relative und in Anführungszeichen gesetzte Programmpfade werden erkannt.
+
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
 #### Autodarts
-
-- Ein beim Verbinden bereits beendetes Match löst keine Spielstart-Effekte mehr aus. Zwischen zwei Spielen unterbricht ein Verbindungsabbruch die Anzeigen nicht mehr.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -20,15 +21,13 @@
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
-#### WLED
+- Wird der Standardlautsprecher erst nach dem Autostart verfügbar, spielt der Caller die nächste Ansage ohne Neustart. Verpasste Ansagen werden übersprungen.
 
-- WLED und HUB75 starten den Ruhemodus erst nach einem gespielten Match. Eine kurze Autodarts-Trennung weckt die Geräte zwischen Spielen nicht mehr auf.
+#### WLED
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
 #### PixelIt
-
-- Beim Hub-Start wacht ein PixelIt-Display erst auf, wenn es tatsächlich einen konfigurierten Effekt anzeigen soll.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -45,8 +44,6 @@
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
 #### GUI, TUI und Weboberfläche / GUI, TUI and Web Interface
-
-- Der HubX-Effektbrowser spielt neu erzeugte Vorschauen mit 20 Bildern pro Sekunde ab.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -66,11 +63,12 @@
 
 #### Allgemein / General
 
+- The upgrade accepts older effect rule and voice command syntax. The migration report names entries with skipped settings and unavailable browsers.
+- External programs and websites with matching names remain separate during migration. Relative and quoted program paths are recognized.
+
 <!-- Add brief user-facing changes here. -->
 
 #### Autodarts
-
-- Connecting to an already finished match no longer triggers match-start effects. A connection loss between games leaves displays alone.
 
 <!-- Add brief user-facing changes here. -->
 
@@ -78,15 +76,13 @@
 
 <!-- Add brief user-facing changes here. -->
 
-#### WLED
+- If the default speaker becomes available after startup, Caller plays the next announcement without a restart. Missed announcements are skipped.
 
-- WLED and HUB75 start the sleep timer after a played match ends. A brief Autodarts disconnect between games no longer wakes the devices.
+#### WLED
 
 <!-- Add brief user-facing changes here. -->
 
 #### PixelIt
-
-- After hub startup, each PixelIt display wakes when its first configured effect is ready to play.
 
 <!-- Add brief user-facing changes here. -->
 
@@ -103,8 +99,6 @@
 <!-- Add brief user-facing changes here. -->
 
 #### GUI, TUI und Weboberfläche / GUI, TUI and Web Interface
-
-- The HubX effect browser plays newly generated previews at 20 frames per second.
 
 <!-- Add brief user-facing changes here. -->
 

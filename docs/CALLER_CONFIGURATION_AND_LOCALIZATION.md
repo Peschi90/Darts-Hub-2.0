@@ -18,6 +18,7 @@ Eigene Soundpacks bauen: [vollständige Key-Referenz mit Auslösern, Ersatzsound
    Die gespeicherten Einstellungen bleiben nach einem Neustart erhalten.
 
 **Hinweise**
+- Aktiviere im Caller **Lokale Wiedergabe** und speichere die Einstellung. Das geht auch über `DartsHub --tui`. Ist der Standardausgang beim Start noch nicht bereit, versucht der Caller ihn bei der nächsten lokalen Soundpack-Ansage erneut zu öffnen. Verpasste Ansagen werden übersprungen. Browser-Audio lässt sich unabhängig davon nutzen.
 - TTS (Sprachausgabe als Ersatz) ist optional und standardmäßig aus; fehlende Sounds bleiben sonst stumm.
 - Die Sprache der Oberfläche unter **Einstellungen** ist unabhängig von der Stimme und der TTS-Sprache.
 - Stimmen ausdrücklich herunterladen; Downloads erfolgen nicht automatisch bei jedem Start.
@@ -41,6 +42,7 @@ Build custom soundpacks: [complete key reference with triggers, fallbacks and ex
    Saved settings remain available after restarting.
 
 **Notes**
+- Enable **Local playback** in Caller and save. You can also do this via `DartsHub --tui`. If the default output is unavailable at startup, Caller tries to open it again for the next local soundpack announcement. Missed announcements are skipped. Browser audio works independently.
 - TTS (spoken fallback) is optional and off by default; missing sounds otherwise remain silent.
 - The interface language under **Settings** is independent of the voice and TTS language.
 - Download voices explicitly; downloads do not run automatically at every startup.

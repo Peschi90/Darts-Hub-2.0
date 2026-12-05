@@ -8,6 +8,8 @@ Der System-Standardbrowser benötigt keine zusätzlichen Parameter. Für Paramet
 
 Der Import übernimmt alte `custom-url-*`-Einträge aus `apps-open.json`: `file`/`url` → Webadresse, `browser` → Browser und `arguments` → Startparameter. Fehlende Browserwerte verwenden den System-Standardbrowser; ein ausdrücklich gewählter, fehlender Browser bleibt erhalten und wird gemeldet. Importierte Einträge starten manuell. Nicht unterstützte Werte und ungültige Adressen werden im Prüfdialog gemeldet. Es werden beim Import keine Webseiten geöffnet.
 
+Beim automatischen Umstieg nennt der Migrationsbericht den alten Eintrag bei fehlendem Browser oder ungültigen Startangaben. Gleichnamige Programme und Webseiten erhalten getrennte Einträge. Ungültige Webseiten bleiben im geschützten Originalarchiv und der übrige Umstieg läuft weiter.
+
 GUI: **External applications → Add website**. Enter a name, full HTTP/HTTPS address, installed browser and optional startup arguments. **Save**, then choose **Open website** on the dashboard. Autostart is available on the Behaviour tab. The browser list comes from the Darts-Hub host, including remote connections.
 
 TUI: **External applications → Add website**. Edit **Url**, **Browser** and optionally **Arguments**, then save. Select the dashboard entry and **Open website**. Existing entries can be switched via **Kind → Website**.
@@ -15,6 +17,8 @@ TUI: **External applications → Add website**. Edit **Url**, **Browser** and op
 The system default browser accepts no extra arguments. Choose a specific browser for parameters, e.g. `--new-window` or `["--new-window"]`. Parameter support is browser-dependent. Browser windows remain under user control and are not closed when Darts-Hub shuts down. Websites therefore have no process monitoring or automatic crash restart. **Handed to browser** reports the handoff, not the page's loading status.
 
 Legacy `custom-url-*` entries are imported from `apps-open.json`: `file`/`url` becomes the website address, `browser` selects a browser and `arguments` provides startup parameters. A missing browser field defaults to the system browser; an explicitly selected unavailable browser is preserved and reported. Imports remain on manual start and never open websites. Unsupported values and invalid addresses appear in the review dialog.
+
+During the automatic upgrade, the migration report identifies the legacy entry when the selected browser is missing or its launch settings are invalid. External programs and websites with matching names remain separate. Invalid website entries stay in the protected originals archive and the rest of the upgrade proceeds.
 
 Webseiten benötigen weder Ausführungsart noch Arbeitsordner. In GUI und TUI entfällt die Betriebssystemauswahl für alle eigenen Anwendungen. Alte Betriebssystemfilter bleiben in gespeicherten Daten erhalten, verhindern aber keinen Start mehr; alte Webseiten-Arbeitsordner werden nicht verwendet. Die Installation auf dem Darts-Hub-Rechner bestimmt das Betriebssystem.
 
