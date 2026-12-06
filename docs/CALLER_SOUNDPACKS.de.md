@@ -131,10 +131,10 @@ Ein neuer aktivierter Einzelwurfcall kann eine laufende normale Ansage abbrechen
 
 | Key | Wann / Inhalt | Ersatz |
 | --- | --- | --- |
-| `<spielername>`, z. B. `alice` oder `bot level 4` | Aufnahme des Namens. Gesuchter Name = Anzeigename ohne führende/abschließende Leerzeichen, in Kleinschreibung; innere Leerzeichen bleiben. | `player<N>`. |
+| `<spielername>`, z. B. `alice` oder `bot-level 4` | Aufnahme des Namens. Gesuchter Name = Anzeigename ohne führende/abschließende Leerzeichen, in Kleinschreibung; innere Leerzeichen bleiben. | `player<N>`. |
 | `player<N>`, z. B. `player1`, `player2`, `player3` | „Spieler 1“, „Spieler 2“ usw.; `<N>` = aktuelle Spielerposition + 1. | TTS „Spieler N“ / „Player N“, sonst stumm. |
 
-Es wird kein Bot-Key `cpu` automatisch gesucht. Ein Bot heißt z. B. `Bot Level 4` und wird über `bot level 4.wav` oder den Positionsersatz angesagt. `CallBotActions` muss dafür aktiv sein. Die aktuelle Spielerposition kann sich nach Bull-Off ändern; `player1` bezeichnet eine Position, keine feste Person. Ein Spielernamen-Key wie `180` würde mit dem Zahlen-Key kollidieren: verwende in solchen Fällen den Positionsersatz.
+Es wird kein Bot-Key `cpu` automatisch gesucht. Ein Bot heißt z. B. `Bot-Level 4` und wird über `bot-level 4.wav` oder den Positionsersatz angesagt. `CallBotActions` muss dafür aktiv sein. Die aktuelle Spielerposition kann sich nach Bull-Off ändern; `player1` bezeichnet eine Position, keine feste Person. Ein Spielernamen-Key wie `180` würde mit dem Zahlen-Key kollidieren: verwende in solchen Fällen den Positionsersatz.
 
 Namensansagen benötigen `CallCurrentPlayer > 0`: beim Start, vor Checkout-Hinweisen und nach normalen Siegeransagen; beim Bull-Off-Sieger vor `bulling_end`. Für jeden Spieler-/Aufnahmenwechsel `CallCurrentPlayer = 2` einstellen.
 
