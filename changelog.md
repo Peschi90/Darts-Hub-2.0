@@ -1,6 +1,6 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.75
+## v0.1.0-beta.76
 
 <!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
 
@@ -8,8 +8,8 @@
 
 #### Allgemein / General
 
-- Der Umstieg übernimmt auch ältere Schreibweisen für Effektregeln und Sprachbefehle. Der Migrationsbericht nennt ausgelassene Einstellungen und fehlende Browser mit dem betroffenen Eintrag.
-- Eigene Programme und Webseiten mit gleichem Namen bleiben beim Umstieg getrennt. Relative und in Anführungszeichen gesetzte Programmpfade werden erkannt.
+- Der Umstieg übernimmt gültige Einstellungen auch dann, wenn einzelne alte Optionen ungültig sind. Der Migrationsbericht nennt ausgelassene und angepasste Werte samt Grund und zeigt, wo die Originale liegen.
+- Negative Wiederholungszahlen für Checkout-Ansagen behalten das bisherige Verhalten. Die Ansagen bleiben ausgeschaltet.
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
@@ -17,11 +17,14 @@
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
+- Deutsche Anmeldemeldungen zeigen Umlaute und Sonderzeichen korrekt an.
+
 #### Caller
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
 
-- Wird der Standardlautsprecher erst nach dem Autostart verfügbar, spielt der Caller die nächste Ansage ohne Neustart. Verpasste Ansagen werden übersprungen.
+- Soundpack-Downloads starten nach kurzen Verbindungsabbrüchen automatisch neu.
+- Einzelne Darts im Segmentmodus werden auch bei Soundpacks angesagt, die Single-Felder oder Bull nur als Zahl aufgenommen haben.
 
 #### WLED
 
@@ -46,6 +49,8 @@
 #### GUI, TUI und Weboberfläche / GUI, TUI and Web Interface
 
 <!-- Kurze Änderungen für Nutzer hier eintragen. -->
+
+- Die Weboberfläche zeigt Sonderzeichen korrekt an, etwa beim Update-Fortschritt und in WLED-Presetlisten.
 
 #### Einstellungen und Import / Settings and Import
 
@@ -63,8 +68,8 @@
 
 #### Allgemein / General
 
-- The upgrade accepts older effect rule and voice command syntax. The migration report names entries with skipped settings and unavailable browsers.
-- External programs and websites with matching names remain separate during migration. Relative and quoted program paths are recognized.
+- Migration imports valid settings when individual legacy options are invalid. The report lists skipped and adjusted settings with a reason and shows where the originals are stored.
+- Negative checkout repeat counts preserve their previous behavior. Checkout announcements stay disabled.
 
 <!-- Add brief user-facing changes here. -->
 
@@ -72,11 +77,14 @@
 
 <!-- Add brief user-facing changes here. -->
 
+- German sign-in messages display umlauts and special characters correctly.
+
 #### Caller
 
 <!-- Add brief user-facing changes here. -->
 
-- If the default speaker becomes available after startup, Caller plays the next announcement without a restart. Missed announcements are skipped.
+- Soundpack downloads restart automatically after brief connection interruptions.
+- Segment mode also announces single darts with soundpacks that record single fields or bull as numbers only.
 
 #### WLED
 
@@ -101,6 +109,8 @@
 #### GUI, TUI und Weboberfläche / GUI, TUI and Web Interface
 
 <!-- Add brief user-facing changes here. -->
+
+- The web interface displays special characters correctly, including in update progress and WLED preset lists.
 
 #### Einstellungen und Import / Settings and Import
 

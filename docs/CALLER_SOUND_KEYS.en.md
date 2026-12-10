@@ -41,9 +41,9 @@ GUI, TUI, local output and browser caller use the same recorded sounds and event
 | `<number>`, e.g. `0`, `60`, `180` | Numeric dart, visit or checkout call. Looks up the actual number, not individual digits. For missing values at least 100: `100plus` when special sounds are enabled; then TTS, otherwise silent. |
 | `100plus` | Missing-number fallback for values at least 100 with `EnableSpecialSounds`. |
 | `reaction_<number>` | Additional reaction after numeric calls at least 100 with `EnableSpecialSounds`, if present. |
-| `s<field>`, `d<field>`, `t<field>` | Segment mode 2: single/double/triple on 1–20. TTS phrase fallback. |
+| `s<field>`, `d<field>`, `t<field>` | Segment mode 2: single/double/triple on 1–20. If the single recording is missing, use the field number recording, e.g. `20` for `s20`. Optional TTS is the final fallback. |
 | `m<field>` | Mode 2 physical miss, using the reported field including `m0`. TTS “Miss” fallback. |
-| `bull`, `bullseye` | Single/double bull in mode 2 and blind support. Ordinary segment mode also accepts `s25`/`d25` as fallbacks. |
+| `bull`, `bullseye` | Single/double bull in mode 2 and blind support. Ordinary segment mode falls back to `s25`/`d25`, then `25`/`50`. |
 | `effect_s<field>`, `effect_d<field>`, `effect_t<field>`, `effect_m<field>` | Mode 3 effects; general fallback `effect_single`, `effect_double`, `effect_triple`, `effect_miss`. No TTS. Cricket first uses the keys below. |
 | `effect_bull`, `effect_bullseye` | Bull effects in mode 3; fallback `effect_s25`/`effect_d25`, then general single/double effect. |
 | `effect_single`, `effect_double`, `effect_triple`, `effect_miss` | General fallback for missing segment effects. |

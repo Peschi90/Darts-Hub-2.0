@@ -118,10 +118,10 @@ Es gibt in dieser Implementierung keinen gesuchten Key `noscore`, `no_score`, `b
 | --- | --- | --- |
 | `CallEveryDart = 0` | Keine normalen Einzelwurfkeys. | Gesamtscore am Ende; Sonderereignisse bleiben aktiv. |
 | `CallEveryDart = 1` | Numerischer Dart-Score. | T20 → `60`; D20 → `40`; Single20 → `20`; Fehlwurf → `0`. Ersatz wie in Abschnitt 4. |
-| `CallEveryDart = 2` | `s<Feld>`, `d<Feld>`, `t<Feld>`, `m<Feld>`. | T20 → `t20`, D20 → `d20`, Single20 → `s20`; Nullpunkte → `m` plus übermitteltes Feld. Fehlt die Datei, TTS „Triple 20“, „Double 20“, „Single 20“ oder „Daneben“, sonst stumm. |
+| `CallEveryDart = 2` | `s<Feld>`, `d<Feld>`, `t<Feld>`, `m<Feld>`. | T20 → `t20`, D20 → `d20`, Single20 → `s20` oder ersatzweise `20`; Nullpunkte → `m` plus übermitteltes Feld. Fehlt eine passende Datei, TTS „Triple 20“, „Double 20“, „Single 20“ oder „Daneben“, sonst stumm. |
 | `CallEveryDart = 3` | `effect_s<Feld>`, `effect_d<Feld>`, `effect_t<Feld>`, `effect_m<Feld>`. | Effekt pro Segment, keine gesprochene Zahl. Ersatz: `effect_single`, `effect_double`, `effect_triple`, `effect_miss`. Fehlt auch dieser, stumm; kein TTS-Ersatz. |
 
-Für normale Felder ist `<Feld>` 1–20. Bull verwendet in Modus 2 `bull` / `bullseye` und in Modus 3 `effect_bull` / `effect_bullseye`; `s25` / `d25` und `effect_s25` / `effect_d25` bleiben Ersatzkeys für bestehende Packs. Modus 1 verwendet `25` / `50`.
+Für normale Felder ist `<Feld>` 1–20. Bull verwendet in Modus 2 `bull` / `bullseye`, ersatzweise `s25` / `d25` und zuletzt `25` / `50`. Modus 3 verwendet `effect_bull` / `effect_bullseye` mit `effect_s25` / `effect_d25` als Ersatz. Modus 1 verwendet `25` / `50`.
 
 Beim Fehlwurf wird das übermittelte Feld verwendet, z. B. `m0`, `m20`, `effect_m0`, `effect_m20`. Der allgemeine Effekt `effect_miss` deckt alle Nullpunkte ab. Der Segmentmodus 2 hat **keinen** allgemeinen `miss`-Dateiersatz; dort gibt es nur die konkrete `m<Feld>`-Datei oder TTS.
 
@@ -131,10 +131,10 @@ Ein neuer aktivierter Einzelwurfcall kann eine laufende normale Ansage abbrechen
 
 | Key | Wann / Inhalt | Ersatz |
 | --- | --- | --- |
-| `<spielername>`, z. B. `alice` oder `bot-level 4` | Aufnahme des Namens. Gesuchter Name = Anzeigename ohne führende/abschließende Leerzeichen, in Kleinschreibung; innere Leerzeichen bleiben. | `player<N>`. |
+| `<spielername>`, z. B. `alice` oder `bot level 4` | Aufnahme des Namens. Gesuchter Name = Anzeigename ohne führende/abschließende Leerzeichen, in Kleinschreibung; innere Leerzeichen bleiben. | `player<N>`. |
 | `player<N>`, z. B. `player1`, `player2`, `player3` | „Spieler 1“, „Spieler 2“ usw.; `<N>` = aktuelle Spielerposition + 1. | TTS „Spieler N“ / „Player N“, sonst stumm. |
 
-Es wird kein Bot-Key `cpu` automatisch gesucht. Ein Bot heißt z. B. `Bot-Level 4` und wird über `bot-level 4.wav` oder den Positionsersatz angesagt. `CallBotActions` muss dafür aktiv sein. Die aktuelle Spielerposition kann sich nach Bull-Off ändern; `player1` bezeichnet eine Position, keine feste Person. Ein Spielernamen-Key wie `180` würde mit dem Zahlen-Key kollidieren: verwende in solchen Fällen den Positionsersatz.
+Es wird kein Bot-Key `cpu` automatisch gesucht. Ein Bot heißt z. B. `Bot Level 4` und wird über `bot level 4.wav` oder den Positionsersatz angesagt. `CallBotActions` muss dafür aktiv sein. Die aktuelle Spielerposition kann sich nach Bull-Off ändern; `player1` bezeichnet eine Position, keine feste Person. Ein Spielernamen-Key wie `180` würde mit dem Zahlen-Key kollidieren: verwende in solchen Fällen den Positionsersatz.
 
 Namensansagen benötigen `CallCurrentPlayer > 0`: beim Start, vor Checkout-Hinweisen und nach normalen Siegeransagen; beim Bull-Off-Sieger vor `bulling_end`. Für jeden Spieler-/Aufnahmenwechsel `CallCurrentPlayer = 2` einstellen.
 

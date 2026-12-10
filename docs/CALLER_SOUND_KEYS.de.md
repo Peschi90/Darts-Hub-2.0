@@ -41,9 +41,9 @@ GUI, TUI, lokale Wiedergabe und Browser-Caller verwenden dieselben aufgezeichnet
 | `<Zahl>`, z. B. `0`, `60`, `180` | Numerische Dart-/Aufnahme-/Checkout-Zahl. Der tatsächlich angeforderte Wert wird gesucht; kein Zusammensetzen aus Ziffern. Ersatz ab 100: `100plus`, falls Spezial-Sounds aktiv; danach TTS, sonst stumm. |
 | `100plus` | Ersatz für fehlende Zahlen ab 100 bei `EnableSpecialSounds`. |
 | `reaction_<Zahl>` | Zusätzlich nach numerischen Ansagen ab 100 bei `EnableSpecialSounds`; nur wenn vorhanden. |
-| `s<Feld>`, `d<Feld>`, `t<Feld>` | Segmentmodus 2: Single, Double oder Triple auf 1–20. Ersatz TTS der Trefferphrase. |
+| `s<Feld>`, `d<Feld>`, `t<Feld>` | Segmentmodus 2: Single, Double oder Triple auf 1–20. Bei fehlender Single-Aufnahme folgt die Feldzahl als Sound, z. B. `20` für `s20`. Danach folgt optional TTS der Trefferphrase. |
 | `m<Feld>` | Segmentmodus 2 bei physischem Fehlwurf; Feld stammt aus der Nachricht, auch `m0`. Ersatz TTS „Daneben“. |
-| `bull`, `bullseye` | Single-/Double-Bull in Segmentmodus 2 sowie im Blind-Support. Im normalen Segmentmodus sind `s25`/`d25` kompatible Ersatzkeys. |
+| `bull`, `bullseye` | Single-/Double-Bull in Segmentmodus 2 sowie im Blind-Support. Im normalen Segmentmodus folgen als Ersatz `s25`/`d25`, dann `25`/`50`. |
 | `effect_s<Feld>`, `effect_d<Feld>`, `effect_t<Feld>`, `effect_m<Feld>` | Einzelwurfmodus 3; Ersatz `effect_single`, `effect_double`, `effect_triple`, `effect_miss`. Kein TTS. Bei Cricket gelten zunächst die Cricket-Keys unten. |
 | `effect_bull`, `effect_bullseye` | Bull-Effekt in Modus 3; Ersatz `effect_s25`/`effect_d25`, danach allgemeiner Single-/Double-Effekt. |
 | `effect_single`, `effect_double`, `effect_triple`, `effect_miss` | Allgemeine Ersatz-Effekte bei fehlendem Segmenteffekt. |

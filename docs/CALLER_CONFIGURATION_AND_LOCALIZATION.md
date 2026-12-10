@@ -6,6 +6,8 @@ In der Websteuerung öffnet **Herunterladen** einen Fortschrittsdialog. Er zeigt
 
 Eigene Soundpacks bauen: [vollständige Key-Referenz mit Auslösern, Ersatzsounds und Beispielen](CALLER_SOUNDPACKS.de.md).
 
+Im Terminal startest du `DartsHub --tui` und wählst **Caller → Soundpacks öffnen**. Bei einem vorübergehenden Verbindungsabbruch startet der Hub den Download bis zu zweimal neu. Du kannst ihn weiterhin abbrechen.
+
 1. Für Live-Ansagen Autodarts verbinden und das gewünschte Board auswählen.
    Anschließend die Seite **Caller** öffnen.
 2. **Caller aktivieren** einschalten.
@@ -29,6 +31,8 @@ Eigene Soundpacks bauen: [vollständige Key-Referenz mit Auslösern, Ersatzsound
 In web control, **Download** opens a progress dialog. It shows transferred data and percentage separately from package extraction, audio extraction and sound mapping with file counts. A download at 100% only means the transfer has finished. Final cleanup keeps a waiting indicator visible. After successful installation the soundpack list refreshes automatically and the dialog closes. Errors and cancellations remain visible. **Close** lets installation continue; **Show progress** reopens the dialog. **Cancel** stops the download or processing before installation finishes. Unsaved Caller settings and browser audio playback survive the list refresh.
 
 Build custom soundpacks: [complete key reference with triggers, fallbacks and examples](CALLER_SOUNDPACKS.en.md).
+
+In the terminal, run `DartsHub --tui` and select **Caller → Open soundpacks**. If the connection drops temporarily, the hub restarts the download up to twice. You can still cancel it.
 
 1. Connect Autodarts and select the intended board for live announcements.
    Then open the **Caller** page.

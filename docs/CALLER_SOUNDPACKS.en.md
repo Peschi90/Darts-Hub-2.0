@@ -118,10 +118,10 @@ This implementation does not request keys `noscore`, `no_score`, `bust_reaction_
 | --- | --- | --- |
 | `CallEveryDart = 0` | No regular single-dart keys. | Visit total at the end; special events remain active. |
 | `CallEveryDart = 1` | Numeric dart score. | T20 → `60`; D20 → `40`; Single20 → `20`; miss → `0`. Fallback as in section 4. |
-| `CallEveryDart = 2` | `s<field>`, `d<field>`, `t<field>`, `m<field>`. | T20 → `t20`; D20 → `d20`; Single20 → `s20`; zero points → `m` plus the reported field. If missing, TTS “Triple 20”, “Double 20”, “Single 20” or “Miss”, otherwise silent. |
+| `CallEveryDart = 2` | `s<field>`, `d<field>`, `t<field>`, `m<field>`. | T20 → `t20`; D20 → `d20`; Single20 → `s20` or `20` as a fallback; zero points → `m` plus the reported field. If no matching recording exists, TTS “Triple 20”, “Double 20”, “Single 20” or “Miss”, otherwise silent. |
 | `CallEveryDart = 3` | `effect_s<field>`, `effect_d<field>`, `effect_t<field>`, `effect_m<field>`. | Segment-specific effects instead of spoken numbers. Fallback: `effect_single`, `effect_double`, `effect_triple`, `effect_miss`. If also missing, silent; no TTS fallback. |
 
-Regular fields use 1–20. Bull uses `bull` / `bullseye` in mode 2 and `effect_bull` / `effect_bullseye` in mode 3. Existing `s25` / `d25` and their effect equivalents remain fallback keys. Mode 1 uses `25` / `50`.
+Regular fields use 1–20. Bull uses `bull` / `bullseye` in mode 2, falling back to `s25` / `d25` and then `25` / `50`. Mode 3 uses `effect_bull` / `effect_bullseye` with `effect_s25` / `effect_d25` as fallbacks. Mode 1 uses `25` / `50`.
 
 Misses use the reported field, for example `m0`, `m20`, `effect_m0`, `effect_m20`. The general effect `effect_miss` covers all zero-point darts. Segment mode 2 has **no** general `miss` file fallback; only the specific `m<field>` recording or TTS.
 
