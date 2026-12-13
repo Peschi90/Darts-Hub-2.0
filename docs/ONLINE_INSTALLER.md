@@ -7,6 +7,13 @@ Der Installer erkennt Windows, Linux oder macOS und x64/ARM64. Er fragt nach sta
 **Linux und macOS** – Terminal öffnen; `curl` und Python 3 müssen vorhanden sein:
 
 ```sh
+curl -fsSL https://get.darts-hub.de/install.sh -o /tmp/dartshub-install.sh
+sh /tmp/dartshub-install.sh
+```
+
+Auch als Einzeiler möglich:
+
+```sh
 curl -fsSL https://get.darts-hub.de | sh
 ```
 

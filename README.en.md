@@ -188,7 +188,7 @@ Effects, palettes and presets are loaded from the controller. If you change them
 
 1. Open **Event rules** and add a rule.
 2. Choose the trigger, such as idle, game start, 180, bust or a win.
-3. Select the target devices. Optionally restrict the rule to a player; if you also specify a player position, both conditions must match.
+3. Select the target devices. Enter a name or `player1` through `player6` in the optional [player filter](docs/erweiterungen/EREIGNISSE.md). The number follows the player ID across legs. Any additional player position must also match.
 
 ![Example WLED rule for 180 points](docs/images/user-guide/en/wled-rule.png)
 

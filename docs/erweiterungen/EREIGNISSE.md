@@ -2,44 +2,58 @@
 
 ## Vollständige Ereignistabelle
 
-Alle aktuell auswählbaren Regeltypen. Ein Haken bedeutet: Das Modul bietet den Typ an. Caller nutzt eigene Ansageoptionen statt dieser Regelkarten. Die Bezeichner in Klammern sind die stabilen Konfigurationsnamen.
+WLED (einschließlich WLED 2D), PixelIt, AWTRIX NG, GIF und HUB75 bieten in GUI, TUI, Weboberfläche, Webapp und Android dieselben Auslöser. Die Bezeichner in Klammern sind die Konfigurationsnamen. Gerätevoraussetzungen und Lizenzfreigaben gelten weiterhin. Caller nutzt eigene Ansageoptionen.
 
-| Ereignis | Bedeutung | WLED | PixelIt | AwtrixNG | GIF |
-| --- | --- | --- | --- | --- | --- |
-| Idle / Spielerfarbe (`Idle`) | Ruhezustand/Grundanzeige im Spielablauf. | ✓ | ✓ | ✓ | — |
-| Match gestartet (`MatchStarted`) | Neues Match startet. | ✓ | ✓ | ✓ | — |
-| Neues Leg / Set (`LegStarted`) | Neues Leg startet (WLED). | ✓ | — | — | — |
-| Genauer Aufnahmescore (`Score`) | Abgeschlossene Aufnahme mit exakter Punktzahl. | ✓ | ✓ | ✓ | ✓ |
-| Aufnahme im Scorebereich (`ScoreRange`) | Abgeschlossene Aufnahme innerhalb eines Punktebereichs. | ✓ | ✓ | ✓ | ✓ |
-| Einzelwurf auf Feld (`DartField`) | Treffer auf gewähltem Feld und optionalem Ring. | ✓ | ✓ | ✓ | ✓ |
-| Single / Double / Triple (`Multiplier`) | Treffer mit dem gewählten Multiplikator unabhängig vom Feld. | ✓ | ✓ | ✓ | ✓ |
-| Drei-Dart-Kombination (`Combo`) | Drei-Dart-Kombination, Reihenfolge unerheblich, kein Bust. | ✓ | ✓ | ✓ | ✓ |
-| Checkout-Kombi (`CheckoutCombo`) | Ein bis drei Darts, die einen erfolgreichen X01-Checkout ergeben. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics-Mark (`CricketMark`) | Gewertete Marks ohne Abschluss oder Punkte. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics-Feld abgeschlossen (`CricketClosed`) | Dritte Mark erreicht, ohne Punkte. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics-Punkte (`CricketScored`) | Punkte erzielt; bei Cut Throat für offene Gegner. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics: Aufnahme ohne gewertete Treffer (`CricketNoScore`) | Nach dem dritten Dart, wenn die gesamte Aufnahme 0 Marks hat. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics: nicht gewertet (`CricketNoMark`) | Kein Zielfeld oder bereits für alle geschlossen. | ✓ | ✓ | ✓ | ✓ |
-| Erste Cricket/Tactics-Mark (`CricketOpened`) | Erste Mark auf einem zuvor unberührten Feld. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics-Feld für alle geschlossen (`CricketClosedAll`) | Letzter Spieler schließt das Feld. | ✓ | ✓ | ✓ | ✓ |
-| Cricket/Tactics: verborgenes Feld entdeckt (`CricketRevealed`) | Zielfeld erstmals von Autodarts aufgedeckt. | ✓ | ✓ | ✓ | ✓ |
-| Bust / Überworfen (`Bust`) | Aufnahme ist überworfen. | ✓ | ✓ | ✓ | ✓ |
-| Leg gewonnen (`GameWon`) | Spiel/Leg gewonnen. | ✓ | ✓ | ✓ | ✓ |
-| Match gewonnen (`MatchWon`) | Match gewonnen; Ergebnis kann noch geöffnet sein. | ✓ | ✓ | ✓ | ✓ |
-| Match beendet und verlassen (`MatchExited`) | Match beendet und tatsächlich verlassen/entfernt, auch bei Abbruch. | ✓ | ✓ | ✓ | — |
-| Highfinish (`HighFinish`) | Gewinn mit Abschluss-Score ab konfigurierter Schwelle. | ✓ | ✓ | ✓ | ✓ |
-| Spieler beigetreten (`PlayerJoined`) | Spieler tritt der Lobby bei. | ✓ | ✓ | ✓ | — |
-| Spieler verlassen (`PlayerLeft`) | Spieler verlässt die Lobby. | ✓ | ✓ | ✓ | — |
-| Darts werden gezogen (`Takeout`) | Beginn des Herausnehmens der Darts. | ✓ | ✓ | ✓ | — |
-| Kalibrierung gestartet (`Calibration`) | Board-Kalibrierungsereignis. | ✓ | — | — | — |
-| Board-Erkennung gestoppt (`BoardStopped`) | Board-Erkennung wurde gestoppt. | ✓ | — | — | — |
-| Ruhemodus (`Sleep`) | WLED-Inaktivitätsschwelle erreicht. | ✓ | — | — | — |
-| Autodarts getrennt (`Disconnected`) | Autodarts-Verbindung getrennt. | ✓ | — | — | — |
-| Anwendungsstart (`AppStart`) | Modul-Anwendungsstartaktion. | — | ✓ | ✓ | — |
-| Leg gestartet (`GameStarted`) | Neues Spiel/Leg startet (Displays). | — | ✓ | ✓ | — |
-| Nach jedem Wurf (`Throw`) | Neuer Wurf; auch für Live-Anzeigen. | — | ✓ | ✓ | — |
-| Spielerwechsel (`PlayerChanged`) | Aktiver Spieler wechselt. | — | ✓ | ✓ | — |
-| Wurf oder Turnwechsel (`ThrowOrTurnChanged`) | Eine Regel reagiert auf neuen Wurf und neue Aufnahme, auch beim selben Spieler. | — | ✓ | ✓ | — |
+| Ereignis | Bedeutung |
+| --- | --- |
+| Idle / Spielerfarbe (`Idle`) | Ruhezustand/Grundanzeige im Spielablauf. |
+| Match gestartet (`MatchStarted`) | Neues Match startet. |
+| Neues Leg / Set (`LegStarted`) | Wechsel zum nächsten Leg oder Set im Match. |
+| Genauer Aufnahmescore (`Score`) | Abgeschlossene Aufnahme mit exakter Punktzahl. |
+| Aufnahme im Scorebereich (`ScoreRange`) | Abgeschlossene Aufnahme innerhalb eines Punktebereichs. |
+| Einzelwurf auf Feld (`DartField`) | Treffer auf gewähltem Feld und optionalem Ring. |
+| Single / Double / Triple (`Multiplier`) | Treffer mit dem gewählten Multiplikator unabhängig vom Feld. |
+| Drei-Dart-Kombination (`Combo`) | Drei-Dart-Kombination, Reihenfolge unerheblich, kein Bust. |
+| Checkout-Kombi (`CheckoutCombo`) | Ein bis drei Darts, die einen erfolgreichen X01-Checkout ergeben. |
+| Cricket/Tactics-Mark (`CricketMark`) | Gewertete Marks ohne Abschluss oder Punkte. |
+| Cricket/Tactics-Feld abgeschlossen (`CricketClosed`) | Dritte Mark erreicht, ohne Punkte. |
+| Cricket/Tactics-Punkte (`CricketScored`) | Punkte erzielt; bei Cut Throat für offene Gegner. |
+| Cricket/Tactics: Aufnahme ohne gewertete Treffer (`CricketNoScore`) | Nach dem dritten Dart, wenn die gesamte Aufnahme 0 Marks hat. |
+| Cricket/Tactics: nicht gewertet (`CricketNoMark`) | Kein Zielfeld oder bereits für alle geschlossen. |
+| Erste Cricket/Tactics-Mark (`CricketOpened`) | Erste Mark auf einem zuvor unberührten Feld. |
+| Cricket/Tactics-Feld für alle geschlossen (`CricketClosedAll`) | Letzter Spieler schließt das Feld. |
+| Cricket/Tactics: verborgenes Feld entdeckt (`CricketRevealed`) | Zielfeld erstmals von Autodarts aufgedeckt. |
+| Bust / Überworfen (`Bust`) | Aufnahme ist überworfen. |
+| Leg gewonnen (`GameWon`) | Spiel/Leg gewonnen. |
+| Match gewonnen (`MatchWon`) | Match gewonnen; Ergebnis kann noch geöffnet sein. |
+| Match beendet und verlassen (`MatchExited`) | Match beendet und tatsächlich verlassen/entfernt, auch bei Abbruch. |
+| Highfinish (`HighFinish`) | Gewinn mit Abschluss-Score ab konfigurierter Schwelle. |
+| Spieler beigetreten (`PlayerJoined`) | Spieler tritt der Lobby bei. |
+| Spieler verlassen (`PlayerLeft`) | Spieler verlässt die Lobby. |
+| Darts werden gezogen (`Takeout`) | Beginn des Herausnehmens der Darts. |
+| Kalibrierung gestartet (`Calibration`) | Board-Kalibrierungsereignis. |
+| Board-Erkennung gestoppt (`BoardStopped`) | Board-Erkennung wurde gestoppt. |
+| Ruhemodus (`Sleep`) | Nach Matchende. Für WLED und HUB75 gilt der konfigurierte Timer, für PixelIt, AWTRIX und GIF fünf Minuten. |
+| Autodarts getrennt (`Disconnected`) | Autodarts-Verbindung getrennt. |
+| Anwendungsstart (`AppStart`) | Modul-Anwendungsstartaktion. |
+| Leg gestartet (`GameStarted`) | Beginn jedes Legs, einschließlich des ersten. |
+| Nach jedem Wurf (`Throw`) | Neuer Wurf; auch für Live-Anzeigen. |
+| Spielerwechsel (`PlayerChanged`) | Aktiver Spieler wechselt. |
+| Wurf oder Turnwechsel (`ThrowOrTurnChanged`) | Eine Regel reagiert auf neuen Wurf und neue Aufnahme, auch beim selben Spieler. |
+| Neue Aufnahme (`TurnChanged`) | Beginn einer Aufnahme, auch beim selben Spieler. |
+| Live-Spielstand (`LiveScoreboard`) | Start und Änderungen am Spielstand. HUB75 benötigt ein Layout. |
+| White Horse (`CricketWhiteHorse`) | Drei verschiedene gültige Triple-Felder in einer Aufnahme, auf denen der Spieler zuvor keine Marks hatte. |
+
+## Spielerfilter / Player filters
+
+Öffne im Modul **Ereignisse**, wähle eine Regel und trage im Spielernamenfeld etwa `player2` ein. Speichere die Regel. In der TUI führt `DartsHub --tui` über dieselbe Modulseite und **Ereignisse** zum Spielerfeld. **Entwurf speichern** übernimmt die Änderung.
+
+- `player1` bis `player6` stehen für die ursprünglichen Plätze im Match. Nach dem Ausbullen und bei Leg- oder Setwechseln bleibt die Zuordnung an die Spieler-ID gebunden. Ein neues Match erhält eine neue Zuordnung.
+- Ein leerer Filter gilt für alle. Andere Namen werden ohne Beachtung der Groß- und Kleinschreibung verglichen. Ist die Position unbekannt, löst ein Platzhalter nicht aus.
+- Bei WLED und HUB75 muss eine zusätzlich gesetzte Spielerposition ebenfalls passen. Position 0 lässt den Namen oder Platzhalter allein entscheiden.
+- Beispiel für zwei gleichnamige Spieler. Wähle **Spielerwechsel**, trage `player2` ein und wähle deinen Effekt. Er startet, wenn der zweite Spieler an die Reihe kommt.
+
+In GUI, web, the paired web app, Android or `DartsHub --tui`, open the module’s events, choose a rule, enter `player2` in the player name field and save the draft. WLED and its 2D mode, PixelIt, AWTRIX, GIF and HUB75 share the same triggers. The reserved values `player1` through `player6` follow the original player IDs across bull-off, legs and sets. A new match resets the mapping. A missing slot never matches a placeholder. Leave blank for everyone or enter a case-insensitive name. Any additional WLED or HUB75 position must also match. HUB75 live scoreboard requires a layout. Sleep uses the WLED or HUB75 timer, or five minutes after the match for the other modules.
 
 ## Regeln in der Android-App
 
@@ -53,9 +67,9 @@ GUI: Ereigniskarte öffnen und speichern. TUI: `DartsHub --tui`, Modul auswähle
 - Einzelwurf-Punkte (`DartScore`) stehen nicht mehr zur Neuauswahl. Auch für animierte Matrix-Scores **DMU** mit Feld/Ring oder Multiplikator verwenden. Bereits gespeicherte und aus V1 importierte Altregeln behalten ihre Werte und Lizenzanforderungen.
 - Feld/Ring etwa Triple 20; Multiplikator Single/Double/Triple feldunabhängig. Kombinationen z. B. `t20,t20,t20` oder `s20,d20,t20`.
 - Gewinn ist von Match-Verlassen getrennt; Netzwerkunterbrechung allein ist kein Exit.
-- Globale Ereignisse ohne Spieler sollten keinen Spielernamenfilter erhalten. WLED blendet ihn bei globalen Board-/Schlaf-/Exit-Ereignissen aus.
-- WLED hat eigene Auswahlprioritäten und Lizenzanforderungen. Ein Haken umgeht keine Lizenz.
-- Namensvorrang und Sortierung: [gemeinsame Funktionen](GEMEINSAM.md). GIF hat keinen zusätzlichen Namensvorrang.
+- Globale Ereignisse ohne Spieler blenden das Spielerfeld aus.
+- WLED hat eigene Auswahlprioritäten und Lizenzanforderungen.
+- Namensvorrang und Sortierung: [gemeinsame Funktionen](GEMEINSAM.md).
 
 Use **DMU** with a field/ring or multiplier for single-dart effects, including animated matrix scores. `DartScore` is no longer offered for new rules. Saved and v1-imported legacy rules retain their values and license requirements.
 
@@ -105,7 +119,7 @@ GUI und TUI: jeweiliges Modul → Regeln → Regel hinzufügen/bearbeiten → Cr
 
 ## Gespeicherte Bedingungen / Stored conditions
 
-WLED, Pixelit, AWTRIX NG und GIF speichern nur die zum Auslöser passenden Bedingungen:
+WLED, HUB75, PixelIt, AWTRIX NG und GIF speichern nur die zum Auslöser passenden Bedingungen:
 `Score` die Punktzahl (`Minimum`), `ScoreRange` beide Grenzen, `DartField` Feld und Ring,
 `Multiplier` nur den Ring, `Combo` nur die Kombination. Andere Auslöser benötigen
 keine dieser fünf Bedingungen. Leere optionale Spielerfilter werden weggelassen;

@@ -187,7 +187,7 @@ Effekte, Paletten und Presets werden vom Controller geladen. Wenn du sie im WLED
 
 1. Öffne **Ereignisregeln** und lege eine Regel an.
 2. Wähle den Anlass, etwa Ruhemodus, Spielstart, 180, Bust oder Sieg.
-3. Wähle die Zielgeräte. Beschränke die Regel bei Bedarf auf einen Spieler; bei einer zusätzlichen Spielerposition müssen beide Angaben passen.
+3. Wähle die Zielgeräte. Trage bei Bedarf einen Namen oder `player1` bis `player6` ein. Der [Spielerfilter](docs/erweiterungen/EREIGNISSE.md) folgt der Spieler-ID auch nach einem Legwechsel. Eine zusätzliche Position muss ebenfalls passen.
 
 ![Beispiel einer WLED-Regel für 180 Punkte](docs/images/user-guide/de/wled-rule.png)
 

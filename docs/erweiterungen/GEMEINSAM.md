@@ -15,7 +15,7 @@
 - Benannte Regeln anlegen, aktivieren/deaktivieren, löschen und sortieren; GUI-Karten per Drag-and-drop, TUI über die angebotenen Sortieraktionen.
 - Je nach Regeltyp Score, Bereich, Feld/Ring, Multiplikator oder Kombination einschränken; optional Spielername.
 - Leerer Spielername bedeutet allgemeine Regel. Groß-/Kleinschreibung und äußere Leerzeichen sind beim Namensvergleich unerheblich.
-- **WLED, PixelIt und AwtrixNG:** Passende aktive Namensregeln unterdrücken allgemeine Regeln desselben Regeltyps pro Zielgerät. Ereignisbedingungen und Gerätezuordnung müssen ebenfalls passen. GIF bietet diesen zusätzlichen Namensvorrang nicht.
+- Passende aktive Regeln mit Namen oder `player1` bis `player6` unterdrücken allgemeine Regeln desselben Regeltyps pro Zielgerät. Ereignisbedingungen und Gerätezuordnung müssen ebenfalls passen.
 - WLED-Ziele gelten pro Regel, PixelIt-/Awtrix-Ziele pro Schritt; alle oder ausgewählte Geräte.
 - Gelöschte Zielgeräte müssen ersetzt werden; Regeln mit verlorener Zuordnung werden in der Oberfläche deaktiviert.
 - Kartenreihenfolge garantiert nicht, dass alle passenden Regeln laufen. Die Module haben zusätzlich Auswahlprioritäten für Scores, Bereiche und Gewinne.

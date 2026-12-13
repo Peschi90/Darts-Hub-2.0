@@ -5,7 +5,7 @@
 - Modul einschalten, Medienordner festlegen und lokale GIF-/PNG-/JPEG-Dateien verwenden.
 - Direkte öffentliche HTTPS-Bildadresse oder Online-Suchbegriff wählen; Websuche optional deaktivieren.
 - Quelle automatisch erkennen oder ausdrücklich lokal, URL bzw. Suche einstellen.
-- [Alle Regeltypen](EREIGNISSE.md): Score, Scorebereich, Bust, Spiel-/Matchgewinn, High Finish, Feld, Multiplikator, Kombination.
+- [Gemeinsame Auslöser](EREIGNISSE.md) für Würfe, Spielerwechsel, Spielstand, Match- und Board-Ereignisse.
 - Optional Spielername, Score/Bereich und passende Dartbedingung filtern.
 - Quelle **Zufällige Datei aus Unterordner** (`Folder`) wählen und einen Unterordner des Medienordners auswählen, etwa `180` oder `scores/180`. Pro Ereignis eine zufällige GIF-/PNG-/JPEG-Datei direkt aus diesem Ordner; weitere Unterordner werden nicht einbezogen. Neue Dateien werden beim nächsten Ereignis berücksichtigt.
 - Mehrere Bilder als Zufallsalternativen je Regel; keine Sequenz. Nach Möglichkeit wird das zuletzt verwendete Bild nicht wiederholt.
@@ -19,11 +19,11 @@
 - Doppelklick im Browser schaltet Vollbild.
 - Aktuelles Bild, Ereignis, Anzeigezustand, Fehler und Viewer-Adresse sehen.
 - Entwurf testen, ohne zu speichern; **Bild ausblenden** beendet die Anzeige sofort.
-- Bei Takeout, neuem Match/Spiel, Match-Verlassen oder Trennung aufräumen. Match-Verlassen ist kein auswählbarer GIF-Exit-Trigger.
+- Nach Takeout, bei neuem Leg, Match-Verlassen oder Trennung das alte Bild ausblenden. Eine passende [Ereignisregel](EREIGNISSE.md) kann ein neues Bild anzeigen.
 
 ## Grenzen
 
-TUI/Headless brauchen Browsermodus, da sie kein GUI-Fenster darstellen. Namensvergleich ignoriert Schreibweise; GIF hat jedoch keinen zusätzlichen Namensvorrang wie WLED/PixelIt/Awtrix. Lokale Quellen sind auf den Medienkatalog beschränkt; entfernte Quellen müssen zulässige öffentliche HTTPS-Adressen sein. Eine Suche kann ohne Ergebnis bleiben. WLED-Presets werden nicht automatisch zu GIFs konvertiert.
+TUI/Headless brauchen Browsermodus, da sie kein GUI-Fenster darstellen. Passende Regeln mit Namen oder `player1` bis `player6` haben Vorrang vor allgemeinen Regeln desselben Typs. Lokale Quellen sind auf den Medienkatalog beschränkt; entfernte Quellen müssen zulässige öffentliche HTTPS-Adressen sein. Eine Suche kann ohne Ergebnis bleiben. WLED-Presets werden nicht automatisch zu GIFs konvertiert.
 
 Weiterlesen: [Einrichtung](../GIF.md).
 
