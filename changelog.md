@@ -1,6 +1,6 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.77
+## v0.1.0-beta.78
 
 <!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
 
@@ -8,13 +8,7 @@
 
 #### Allgemein / General
 
-- WLED, WLED 2D, PixelIt, AWTRIX, GIF und HUB75 bieten dieselben Ereignisse, auch in der Android-App 1.0.1. Mit `player1` bis `player6` bleibt ein Effekt auch nach einem Legwechsel beim selben Spieler.
-
-- Der Umstieg übernimmt gültige Einstellungen auch dann, wenn einzelne alte Optionen ungültig sind. Der Migrationsbericht nennt ausgelassene und angepasste Werte samt Grund und zeigt, wo die Originale liegen.
-- Negative Wiederholungszahlen für Checkout-Ansagen behalten das bisherige Verhalten. Die Ansagen bleiben ausgeschaltet.
-
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
+- Darts-Hub behält Gesamtlogs und Runtime-Logs für heute und gestern. Zusammengefasste Statusabfragen und kompaktere Details sparen Speicherplatz.
 
 #### Autodarts
 
@@ -26,7 +20,7 @@
 
 #### WLED
 
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
+- Jede Aktion steht mit Anfrage und Antwort in einer Logzeile. Die Konsole zeigt die Details weiterhin formatiert an.
 
 #### PixelIt
 
@@ -64,13 +58,7 @@
 
 #### Allgemein / General
 
-- WLED, WLED 2D, PixelIt, AWTRIX, GIF and HUB75 offer the same events, including in the Android app 1.0.1. Use `player1` through `player6` to keep effects with the same player across legs.
-
-- Migration imports valid settings when individual legacy options are invalid. The report lists skipped and adjusted settings with a reason and shows where the originals are stored.
-- Negative checkout repeat counts preserve their previous behavior. Checkout announcements stay disabled.
-
-
-<!-- Add brief user-facing changes here. -->
+- Darts-Hub keeps combined and Runtime logs for today and yesterday. Grouped status requests and compact details save disk space.
 
 #### Autodarts
 
@@ -82,7 +70,7 @@
 
 #### WLED
 
-<!-- Add brief user-facing changes here. -->
+- Each action fits on one log line with its request and response. The console still shows formatted details.
 
 #### PixelIt
 
