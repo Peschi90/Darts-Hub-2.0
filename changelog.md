@@ -1,105 +1,39 @@
 # Changelog – Darts-Hub 2.0
 
-## v0.1.0-beta.78
-
-<!-- Geplante nächste Version. Bei Bedarf vor dem Release anpassen. / Planned next version; adjust before release if needed. -->
+## v2.0.0
 
 ### Deutsch
 
-#### Allgemein / General
+#### Erste stabile Version
 
-- Darts-Hub behält Gesamtlogs und Runtime-Logs für heute und gestern. Zusammengefasste Statusabfragen und kompaktere Details sparen Speicherplatz.
+- Darts-Hub läuft unter Windows, Linux und macOS auf x64 und ARM64. Wähle die grafische Oberfläche, das Terminal oder den Betrieb ohne Oberfläche. Im Browser kannst du den Hub auch vom Handy aus bedienen.
+- Verbinde dein Autodarts-Board und aktiviere nur die Erweiterungen, die du brauchst. Beleuchtung und Anzeigen funktionieren auch bei ausgeschaltetem Caller.
+- Zwei mitgelieferte Bibliotheken erhalten Sicherheitsupdates.
 
-#### Autodarts
+#### Ansagen, Licht und Anzeigen
 
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
+- Wähle ein Soundpack für den Caller und höre die Ansagen am Hub oder im Browser.
+- Verknüpfe Spielereignisse mit Effekten für WLED, WLED 2D, PixelIt, AWTRIX, GIF und HUB75. Mit `player1` bis `player6` bleiben die Effekte auch beim Legwechsel dem richtigen Spieler zugeordnet.
 
-#### Caller
+#### Installation und Wechsel von Version 1
 
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### WLED
-
-- Jede Aktion steht mit Anfrage und Antwort in einer Logzeile. Die Konsole zeigt die Details weiterhin formatiert an.
-
-#### PixelIt
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### AwtrixNG
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### GIF
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### Eigene Anwendungen / External Apps
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### GUI, TUI und Weboberfläche / GUI, TUI and Web Interface
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### Einstellungen und Import / Settings and Import
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### Updates und Installation / Updates and Installation
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
-
-#### Lizenz und Support / Licensing and Support
-
-<!-- Kurze Änderungen für Nutzer hier eintragen. -->
+- Wähle im [Online-Installer](https://github.com/Peschi90/Darts-Hub-2.0/blob/main/docs/ONLINE_INSTALLER.md) den stabilen Kanal oder entpacke das passende Archiv vollständig. Die [Schnelleinrichtung](https://github.com/Peschi90/Darts-Hub-2.0/blob/main/docs/SETUP.md) führt dich durch die ersten Schritte.
+- Beim [Import aus Version 1](https://github.com/Peschi90/Darts-Hub-2.0/blob/main/docs/LEGACY_IMPORT.md) zeigt der Bericht, welche Einstellungen angepasst oder übersprungen wurden und warum.
 
 ### English
 
-#### Allgemein / General
+#### First stable release
 
-- Darts-Hub keeps combined and Runtime logs for today and yesterday. Grouped status requests and compact details save disk space.
+- Darts-Hub runs on Windows, Linux and macOS on x64 and ARM64. Choose the desktop app, the terminal interface or headless mode. You can also control the hub from your phone’s browser.
+- Connect your Autodarts board and enable the extensions you need. Lights and displays work even when Caller is off.
+- Two bundled libraries have received security updates.
 
-#### Autodarts
+#### Announcements, lights and displays
 
-<!-- Add brief user-facing changes here. -->
+- Choose a Caller soundpack and listen on the hub or in your browser.
+- Link game events to effects for WLED, WLED 2D, PixelIt, AWTRIX, GIF and HUB75. Use `player1` through `player6` to keep effects assigned to the same player across legs.
 
-#### Caller
+#### Installation and migration from version 1
 
-<!-- Add brief user-facing changes here. -->
-
-#### WLED
-
-- Each action fits on one log line with its request and response. The console still shows formatted details.
-
-#### PixelIt
-
-<!-- Add brief user-facing changes here. -->
-
-#### AwtrixNG
-
-<!-- Add brief user-facing changes here. -->
-
-#### GIF
-
-<!-- Add brief user-facing changes here. -->
-
-#### Eigene Anwendungen / External Apps
-
-<!-- Add brief user-facing changes here. -->
-
-#### GUI, TUI und Weboberfläche / GUI, TUI and Web Interface
-
-<!-- Add brief user-facing changes here. -->
-
-#### Einstellungen und Import / Settings and Import
-
-<!-- Add brief user-facing changes here. -->
-
-#### Updates und Installation / Updates and Installation
-
-<!-- Add brief user-facing changes here. -->
-
-#### Lizenz und Support / Licensing and Support
-
-<!-- Add brief user-facing changes here. -->
+- Select the stable channel in the [online installer](https://github.com/Peschi90/Darts-Hub-2.0/blob/main/docs/ONLINE_INSTALLER.md) or extract the entire archive for your system. Follow the [quick setup guide](https://github.com/Peschi90/Darts-Hub-2.0/blob/main/docs/SETUP.md) to get started.
+- When you [import settings from version 1](https://github.com/Peschi90/Darts-Hub-2.0/blob/main/docs/LEGACY_IMPORT.md), the report explains which settings were adjusted or skipped and why.
