@@ -16,7 +16,7 @@ Die Funktionen verwenden die AWTRIX-NG-Dateischnittstelle unter `/api/v1/files` 
 
 GUI: Icon in der Gerätekarte auswählen → Matrixvorschau. Im Webinterface ist dieselbe Aktion neben der Icon-Auswahl verfügbar. TUI: Gerätename · GIFs und Icons → Matrixvorschau → Datei auswählen; das Fenster zeigt eine Animation mit farbigen LED-Zeichen.
 
-Die Datei wird mit dem konfigurierten Gerätezugang direkt aus `/ICONS` geladen. Die Vorschau verändert die Anzeige des Controllers nicht. GIFs werden mit ihren Bildzeiten animiert, JPEGs bleiben statisch. Die Darstellung zeigt eine 32×8-Matrix; kleine Bilder bleiben in Originalgröße und werden zentriert, größere werden proportional mit pixelgenauer Skalierung passend verkleinert. Die Originalgröße steht darüber. Effekte, Helligkeit und Farbkalibrierung der tatsächlichen Hardware werden nicht simuliert.
+Die Datei wird mit dem konfigurierten Gerätezugang direkt aus `/ICONS` geladen. Die Vorschau verändert die Anzeige des Controllers nicht. GIFs werden mit ihren Bildzeiten animiert, JPEGs bleiben statisch. Die Darstellung berücksichtigt 32×8- und 64×8-Displays. Kleine Bilder bleiben in Originalgröße und werden zentriert, größere werden proportional mit pixelgenauer Skalierung passend verkleinert. Die Originalgröße steht darüber. Effekte, Helligkeit und Farbkalibrierung der tatsächlichen Hardware werden nicht simuliert.
 
 Die Vorschau lädt nur auf Wunsch und hält nur die aktuell ausgewählte Animation vor. Ein Wechsel der Icon-Auswahl entfernt sie; beim Verlassen der Anzeige stoppt die Animation. Datei maximal 4 MiB, Bild maximal 1024×1024 und 262144 Pixel, Animation maximal 600 Bilder. Die Bilder werden für alle Oberflächen mit demselben betriebssystemunabhängigen Decoder verarbeitet. Es gibt keine neuen Moduleinstellungen oder Änderungen am Altimport.
 
@@ -30,6 +30,6 @@ Im Verwaltungsdialog startet die Matrixvorschau direkt bei der Dateiauswahl. Der
 
 ## Vollbild ohne Text / Fullscreen without text
 
-In der Ereignisregel **gif** als Anzeigevorlage wählen und den Text-Override ausschalten. Für Vollbild eine 32×8-GIF-Datei verwenden. Die Icon-ID ist der Dateiname ohne Endung. Hochladen und Testsequenz verändern den Controller; die virtuelle Vorschau liest nur die Datei. HubX-GIFs lassen sich ebenfalls direkt auf einen gewählten Controller übernehmen: [HubX](HUBX.md).
+In der Ereignisregel **gif** als Anzeigevorlage wählen und den Text-Override ausschalten. Für Vollbild ein GIF in Displaygröße (32×8 oder 64×8) verwenden. Die Icon-ID ist der Dateiname ohne Endung. Hochladen und Testsequenz verändern den Controller; die virtuelle Vorschau liest die Icon-Liste und die Bilddatei. HubX-GIFs lassen sich ebenfalls direkt auf einen gewählten Controller übernehmen: [HubX](HUBX.md).
 
-Select **gif** in an event step, disable custom text and choose the installed icon ID (filename without extension). A 32×8 GIF fills the whole matrix. Virtual preview only reads the icon; upload and device testing change the controller. [HubX](HUBX.md) also supports standalone GIF uploads.
+Select **gif** in an event step, disable custom text and choose the installed icon ID (filename without extension). Use a GIF matching the full matrix size (32×8 or 64×8). Virtual preview reads the inventory and the icon. Uploading and device testing change the controller. [HubX](HUBX.md) also supports standalone GIF uploads.

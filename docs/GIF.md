@@ -15,7 +15,7 @@ Für Spielereignisse zuerst das Board unter **Autodarts** verbinden. Der Caller 
 
 Im Browser schaltet Doppelklick auf Vollbild. Bei Netzwerkfreigabe die angezeigte Adresse mit Zugangsschlüssel verwenden und vertraulich behandeln.
 
-TUI: Seite **GIF**, **Enter** zum Bearbeiten. Headless nutzt die gespeicherten Einstellungen; [Startargumente](START_ARGUMENTS.md).
+TUI: Seite **GIF**, **Enter** zum Bearbeiten. Wähle **Browser** oder **Fenster und Browser**, speichere den Entwurf und öffne die Browseranzeige zum Testen. Headless nutzt die gespeicherten Einstellungen. [Startargumente](START_ARGUMENTS.md).
 
 ## English
 
@@ -32,4 +32,4 @@ Connect your board under **Autodarts** for game events. Caller may stay disabled
 
 Double-click the browser display for fullscreen. For network access, use the displayed URL with its access key and keep it private.
 
-TUI: **GIF**, **Enter** to edit. Headless uses saved settings; [startup arguments](START_ARGUMENTS.md).
+TUI: **GIF**, **Enter** to edit. Choose **Browser** or **Window and browser**, save the draft and open the browser display to test playback. Headless uses saved settings. [Startup arguments](START_ARGUMENTS.md).

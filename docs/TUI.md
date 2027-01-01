@@ -1,5 +1,7 @@
 # Terminalbedienung / Terminal interface
 
+**Dart Coach Kiesel Connector** ist ein eigener Navigationseintrag. Du kannst einen oder beide Gerätecodes anfordern, die Links öffnen, eine Kopplung abbrechen, die Konten einzeln trennen und die Hub-Ausgaben freigeben. Die Übersicht zeigt die aktive Spielquelle und das zugehörige Board. Unter **Was ist Dart Coach Kiesel?** findest du Hinweise zur eigenen Treffererkennung und zum Einzelspielertraining. Für Online-Partien nutzt du weiterhin Autodarts. **Erklärvideo ansehen** spielt die deutsche oder englische Fassung direkt im Terminal ab. Mit **Tab** und **Enter** bedienst du die Wiedergabe. [Anleitung DE/EN](KIESEL_CONNECTOR.md)
+
 ## Deutsch
 
 Die **System**-Ansicht unter **Weitere Module / System** zeigt die echten Backend-Pfade. HubX-Pakete lassen sich über den Posteingang oder den Dateiimport prüfen und übernehmen. Terminal-Updates funktionieren auch ohne TUI mit `--update`; vollständige Entfernung mit `--uninstall` nach Bestätigung. [System](SYSTEM.md) · [HubX](HUBX.md) · [Startargumente](START_ARGUMENTS.md)

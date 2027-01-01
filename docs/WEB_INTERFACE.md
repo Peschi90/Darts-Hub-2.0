@@ -1,5 +1,7 @@
 # Darts-Hub im Browser / Darts-Hub in your browser
 
+**Dart Coach Kiesel Connector** ist im lokalen Web und in einer gültig gekoppelten Online-Webapp verfügbar. Der Connector zeigt die aktive Spielquelle und verwaltet beide Konten per Gerätecode. [Anleitung DE/EN](KIESEL_CONNECTOR.md)
+
 ## Deutsch
 
 Update-Dialog: **Auf Darts-Hub herunterladen** lädt das passende Paket auf den Darts-Hub-Rechner, nicht auf dein Smartphone oder deinen Browser-PC. Der Fortschritt wird im Dialog angezeigt. Danach startet **Installieren und neu starten** nach deiner Bestätigung die Aktualisierung im vorhandenen Installationsordner. Konfiguration, Soundpacks und Daten bleiben erhalten. Die Weboberfläche verbindet sich nach dem Neustart neu. Laufende Ansagen und Spiele werden unterbrochen; speichere vorher offene Änderungen. Dies gilt für veröffentlichte Installationen unter Windows, Linux und macOS; Entwicklungsstarts werden nicht überschrieben.

@@ -6,7 +6,7 @@
 AWTRIX-NG hält gesendete Apps wie `darts_event` nur im Arbeitsspeicher. Nach einem Neustart können sie fehlen, obwohl ihr Name noch in der gespeicherten Reihenfolge steht. Darts-Hub stellt App-Reihenfolge, deaktivierte Apps, Einstellungen und Displayzustand wieder her und aktiviert die vorherige App nur, wenn sie noch verfügbar ist. Eine fehlende App blockiert die Wiederherstellung nicht. Das gilt gemeinsam für GUI, Weboberfläche und TUI; dort unter **AwtrixNG** das Gerät prüfen/neu laden. Neue Ereignisse senden ihre Anzeige erneut.
 
 ### GIF-Vorlage und HubX
-Für Vollbild-Icons **gif** auswählen, **Vorlagentext ersetzen** ausschalten und ein auf dem Controller vorhandenes Icon wählen. Die Vorlage hat keinen Text und verwendet einen festen Icon-Modus. Für Vollbild eine **32×8-GIF-Datei** verwenden; kleine Icons werden nicht auf die volle Breite gestreckt. Die virtuelle Vorschau verändert den Controller nicht, **Testsequenz** dagegen sendet den Entwurf tatsächlich. Danach speichern.
+Für Vollbild-Icons **gif** auswählen, **Vorlagentext ersetzen** ausschalten und ein auf dem Controller vorhandenes Icon wählen. Die Vorlage hat keinen Text und verwendet einen festen Icon-Modus. Für Vollbild eine **32×8- oder 64×8-GIF-Datei** passend zum Display verwenden. Kleine Icons bleiben in Originalgröße. Die virtuelle Vorschau verändert den Controller nicht, **Testsequenz** dagegen sendet den Entwurf tatsächlich. Danach speichern.
 
 ![GIF-Vorlage mit Beispieldaten](images/user-guide/de/awtrix-gif.png)
 
@@ -33,7 +33,7 @@ TUI: Seite **AwtrixNG**, **Enter** zum Bearbeiten. Headless nutzt die gespeicher
 AWTRIX NG keeps pushed apps such as `darts_event` in memory. After a restart they may be missing even when their names remain in the saved order. Darts-Hub restores app order, disabled apps, settings and display state, and only activates the previous app if it is still available. A missing app does not block recovery. This shared behavior applies to GUI, web UI and TUI; use the device check/reload action under **AwtrixNG**. New events push their display again.
 
 ### GIF template and HubX
-For fullscreen icons choose **gif**, disable custom text and select an installed controller icon. Use a **32×8 GIF**; smaller icons are not stretched. Virtual previews leave the controller unchanged; device tests send the draft. Save afterwards. Discover/share/import events from the module's HubX area. Included GIFs are also offered separately; standalone GIF imports upload to a selected controller after conflict review without creating a rule. [HubX](HUBX.md)
+For fullscreen icons choose **gif**, disable custom text and select an installed controller icon. Use a **32×8 or 64×8 GIF** matching the display. Smaller icons keep their size. Virtual previews leave the controller unchanged; device tests send the draft. Save afterwards. Discover/share/import events from the module's HubX area. Included GIFs are also offered separately; standalone GIF imports upload to a selected controller after conflict review without creating a rule. [HubX](HUBX.md)
 
 ![GIF template with example data](images/user-guide/en/awtrix-gif.png)
 
@@ -169,7 +169,7 @@ On normal exit through the window close button, TUI, or headless stop, the local
 
 Die Ereigniskarten in GUI und Web zeigen den berechneten Anzeige-Payload mit Beispielwerten (180 Punkte, 121 Rest). Farben, Paletten, Hintergrundeffekte und Overlays werden animiert. Scrollrichtung, Modus, Pause und Tempo werden berücksichtigt: 100 entspricht etwa 21 Pixeln pro Sekunde, 50 etwa 10,5; 0 hält den Text an. Die geladenen Einstellungen der ersten ausgewählten, aktivierten Uhr werden mit den Moduleinstellungen und den Änderungen am Ereignis kombiniert. Ohne erreichbare Uhr gelten die lokalen Standardwerte.
 
-Terminal: AWTRIX → Ereignisse → Sequenzschritt → Virtuelle LED-Matrix öffnet dieselbe animierte Vorschau mit Farbausgabe. Die Vorschau liest nur Icon-Dateien von der Uhr; sie sendet keine Anzeige- oder Einstellungsbefehle.
+Terminal: AWTRIX → Ereignisse → Sequenzschritt → Virtuelle LED-Matrix öffnet dieselbe animierte Vorschau mit Farbausgabe. Die Vorschau liest die Icon-Liste und die benötigten Bilder von der Uhr. Sie sendet keine Anzeige- oder Einstellungsbefehle.
 
 GUI, web and terminal share the same bounded animation frames. At most 256 frames are retained per preview; long scrolling cycles may therefore have coarser animation steps. Unchanged diagnostic updates do not restart the GUI animation. Firmware fonts and random effect sequences are approximations. Icons are downloaded from the first selected enabled clock using its configured authentication; embedded GIF/JPEG data URLs also work. A bounded cache prevents repeated downloads while editing. Missing/unreachable icons are reported and take no text space. Custom fonts/palettes, charts and unsupported drawing commands remain preview limitations.
 
@@ -263,3 +263,19 @@ Press Enter to skip the PUT test. Review the text report before sharing and add
 the exact Darts-Hub version. No apps are created or deleted. Missing names do not
 prove an upload failed. Windows PowerShell and Git Bash were tested with a local
 HTTP simulator; physical-clock, native Linux/macOS and ARM64 checks remain open.
+
+### Fehlende Vorlagen und Icons
+
+Beim HubX-Import erhält die mitgelieferte Anzeigevorlage einen lokalen Namen. So können „T20“ und „Miss“ beide auf `score_hubX.json` verweisen, obwohl kein Ereignis so heißt. Der Standardordner ist `hubx/awtrix/templates` im Datenverzeichnis des Hubs.
+
+Das Startprotokoll und der AwtrixNG-Bereich in GUI, TUI und Web zeigen fehlende Vorlagen aktiver Regeln an. Spiele können weiterlaufen. Vor dem Speichern die Originaldateien aus einer [Sicherung](BACKUPS.md) oder dem Vorlagenordner der früheren Installation wiederherstellen und unter **Vorlagen → Vorlagen neu laden** aktualisieren. In der TUI steht **Vorlagen neu laden** im AwtrixNG-Menü. Alternativ die betroffenen Regeln ändern oder deaktivieren.
+
+Die Matrixvorschau nutzt die Auflösung der ausgewählten Uhr und deren Icon-Liste. Fehlt ein Bild, bleibt der Gerätestatus erhalten. Nach Änderungen direkt an der Uhr die Icon-Liste aktualisieren.
+
+### Missing templates and icons
+
+HubX imports give each bundled display template a local name. Both “T20” and “Miss” can reference `score_hubX.json` without any event having that name. The default folder is `hubx/awtrix/templates` in the hub data directory.
+
+The startup log and the AwtrixNG page in the GUI, TUI and web interface list missing templates for active rules. Matches can continue. Before saving, restore the original files from a [backup](BACKUPS.md) or the previous installation and use **Templates → Reload templates**. In the TUI use **Reload templates** in the AwtrixNG menu. You can also edit or disable the affected rules.
+
+The matrix preview uses the selected clock’s resolution and icon inventory. A missing image leaves the device status intact. Refresh the icon list after changing files directly on the clock.

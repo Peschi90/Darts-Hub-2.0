@@ -1,5 +1,9 @@
 # Darts-Hub 2.0 – Benutzeranleitung
 
+## Dart Coach Kiesel Connector
+
+Wähle **Dart Coach Kiesel Connector** in der Navigation der Desktop-GUI, der TUI, der lokalen Weboberfläche, der gekoppelten Online-Webapp oder der kompatiblen Android-App. Die [Anleitung für den Connector](docs/KIESEL_CONNECTOR.md) beschreibt Gerätecode, Board-Auswahl und Kontoverwaltung. Das Dashboard zeigt automatisch, welche Quelle die Hub-Ausgaben belegt, mit Board und Verbindungsstatus.
+
 [Funktionsumfang aller Erweiterungen](docs/erweiterungen/README.md) – Funktionslisten, Ereignisse und Einstellungen.
 
 Online installieren: Der [Online-Installer](docs/ONLINE_INSTALLER.md) erkennt dein System und fragt nach GUI, TUI oder Headless sowie Autostart.
